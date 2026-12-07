@@ -1,6 +1,6 @@
 import { chromium } from 'playwright';
 
-const base = 'http://localhost:3000';
+const base = process.env.BASE || 'http://localhost:3000';
 const pages = process.argv[2] ? process.argv[2].split(',') : ['/'];
 const vps = {
   desktop: { width: 1440, height: 900 },
