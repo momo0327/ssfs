@@ -49,8 +49,15 @@ export const forening = {
   ],
 } as const;
 
-/** Webbplatsens publika adress – används för metadata, sitemap och OG-bilder. */
+/**
+ * Webbplatsens publika adress – används för metadata, sitemap och OG-bilder.
+ *
+ * Sätts via miljövariabeln NEXT_PUBLIC_SITE_URL. När föreningen har en egen
+ * domän ändras den variabeln (i Vercel under Settings → Environment Variables),
+ * så behöver inget i koden röras.
+ */
 export const webbplats = {
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.ssfs.se",
+  url: (process.env.NEXT_PUBLIC_SITE_URL ?? "https://ssfs-six.vercel.app")
+    .replace(/\/+$/, ""),
   sprak: "sv-SE",
 };
