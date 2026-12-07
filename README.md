@@ -1,36 +1,207 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# SSFS — Somaliska Svenska Fotbollssällskapet
 
-## Getting Started
+Webbplats för föreningen SSFS. Byggd med Next.js, TypeScript och Tailwind CSS.
 
-First, run the development server:
+Språket på webbplatsen är svenska. Koden är förberedd för att fler språk ska
+kunna läggas till senare.
+
+---
+
+## Kom igång
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+cp .env.example .env.local   # fyll i värdena, se nedan
+npm run dev                  # http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Andra kommandon:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm run build    # bygger för produktion
+npm start        # kör den byggda versionen
+npm run lint     # kodgranskning
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## Uppdatera innehållet
 
-To learn more about Next.js, take a look at the following resources:
+All text, alla bilder och alla föreningsuppgifter ligger i mappen `content/`.
+Du behöver inte kunna programmera för att ändra dem – öppna filen, ändra texten
+mellan citattecknen och spara.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+| Fil | Vad du ändrar där |
+|---|---|
+| `content/forening.ts` | E-post, telefon, adress, organisationsnummer, bankgiro, Swish, sociala medier |
+| `content/sidor.ts` | All text på startsidan, Om oss, Verksamhet, Bli medlem och Kontakt |
+| `content/nyheter.ts` | Nyhetsartiklar |
+| `content/bilder.ts` | Alla bilder på webbplatsen |
+| `content/navigation.ts` | Menyns och sidfotens länkar |
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Lägga upp en nyhet
 
-## Deploy on Vercel
+Öppna `content/nyheter.ts`, kopiera ett helt block (från `{` till `},`) och
+klistra in det **överst** i listan. Ändra sedan:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```ts
+{
+  slug: "nytt-lag-startar",            // adressen: små bokstäver, bindestreck
+  titel: "Nytt lag startar i höst",
+  datum: "2026-12-07",                 // åååå-mm-dd
+  ingress: "En eller två meningar som sammanfattar nyheten.",
+  bild: "traning",                     // ett namn ur content/bilder.ts
+  kategori: "Föreningsnytt",           // Föreningsnytt | Match | Evenemang | Verksamhet
+  text: `Första stycket.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## En mellanrubrik
+
+Nästa stycke. Tom rad mellan styckena.`,
+},
+```
+
+Spara filen. Nyheten syns direkt på `/nyheter` och på startsidan, och får en
+egen sida. Nyheter sorteras automatiskt med den senaste först.
+
+### Byta ut en bild mot föreningens egen
+
+1. Lägg bildfilen i `public/img/`, till exempel `traning-angered.jpg`
+2. Öppna `content/bilder.ts` och ändra raden till `src: "/img/traning-angered.jpg"`
+3. Ta bort raden `foto: { ... }` — fotografkrediten behövs inte för egna bilder
+4. Skriv en beskrivande `alt`-text på svenska
+
+Beskärning, bildstorlekar och laddning sköts automatiskt.
+
+### Platshållare
+
+Uppgifter som ännu inte är bekräftade visas med en tydlig markering
+*(ej bekräftad)* på webbplatsen. De är märkta med `platshallare: true` i
+`content/forening.ts`, eller med kommentaren `PLATSHÅLLARE` i `content/sidor.ts`.
+
+**Gå igenom alla platshållare innan webbplatsen publiceras.** Sätt
+`platshallare: false` när uppgiften är bekräftad, så försvinner markeringen.
+
+Det här behöver styrelsen fylla i:
+
+- [ ] E-postadress, telefonnummer och postadress
+- [ ] Organisationsnummer
+- [ ] Bankgiro och Swish
+- [ ] Föreningens historia och bildandeår (`content/sidor.ts` → `omOss.historia`)
+- [ ] Styrelsens namn och roller (`content/sidor.ts` → `omOss.styrelse`)
+- [ ] Medlemsavgifter när årsmötet fastställt dem
+- [ ] Träningstider och åldersgrupper
+- [ ] Länkar till Facebook och Instagram
+- [ ] Ersätt exempelnyheterna i `content/nyheter.ts` med riktiga nyheter
+- [ ] Granska integritetspolicyn
+- [ ] Byt ut Unsplash-bilderna mot föreningens egna foton
+
+---
+
+## Kontaktformuläret
+
+Formuläret på `/kontakt` skickar e-post via [Resend](https://resend.com).
+Gratisnivån räcker gott för en förening.
+
+**Formuläret påstår aldrig att ett meddelande skickats om e-posttjänsten inte
+är konfigurerad.** Är nycklarna inte satta svarar det med ett tydligt felmeddelande
+och ber besökaren mejla föreningen direkt.
+
+### Så kopplar du på e-post
+
+1. Skapa ett konto på [resend.com](https://resend.com)
+2. Lägg till och verifiera föreningens domän under **Domains**
+3. Skapa en API-nyckel under **API Keys**
+4. Fyll i `.env.local`:
+
+```env
+RESEND_API_KEY="re_..."
+KONTAKT_MOTTAGARE="styrelsen@ssfs.se"
+KONTAKT_AVSANDARE="webbformular@ssfs.se"
+NEXT_PUBLIC_SITE_URL="https://www.ssfs.se"
+```
+
+`KONTAKT_AVSANDARE` måste tillhöra den verifierade domänen. Flera mottagare
+separeras med komma.
+
+> **Lägg aldrig `.env.local` i Git och dela den aldrig.** Den är redan
+> undantagen i `.gitignore`.
+
+### Skydd i formuläret
+
+- Validering både i webbläsaren och på servern, med samma regler
+- Dolt fält (honungsfälla) som bara robotar fyller i
+- Tidskontroll som stoppar inskick som sker orimligt snabbt
+- Högst 5 meddelanden per IP-adress och timme
+- Svar på svenska vid alla fel
+- Uppgifterna sparas inte någonstans på webbplatsen – de skickas som e-post
+
+---
+
+## Publicera webbplatsen
+
+Enklast via [Vercel](https://vercel.com), som har en gratisnivå:
+
+1. Koppla GitHub-förrådet till Vercel
+2. Lägg in miljövariablerna under **Settings → Environment Variables**
+   (samma som i `.env.local`)
+3. Vercel bygger och publicerar automatiskt vid varje ändring i `main`
+
+Sätt `NEXT_PUBLIC_SITE_URL` till den riktiga adressen, annars pekar sitemap
+och metadata fel.
+
+---
+
+## Så är projektet uppbyggt
+
+```
+app/                  sidor och adresser
+  api/kontakt/        serverkod som skickar kontaktmejlet
+  nyheter/[slug]/     en sida per nyhet
+components/           återanvändbara byggdelar
+content/              ← all text, alla bilder, alla uppgifter
+lib/                  hjälpfunktioner och valideringsregler
+public/img/           föreningens egna bilder läggs här
+```
+
+### Designsystem
+
+Färger, typografi, knappar och avstånd är definierade på ett enda ställe:
+`app/globals.css`. Ändra en färg där och den ändras på hela webbplatsen.
+
+| | |
+|---|---|
+| `--color-djup` `#0E1C17` | mörk bottenfärg, planens gröna svärta |
+| `--color-kalk` `#F7F6F1` | sidans ljusa bakgrund |
+| `--color-himmel` `#1178BE` | accentfärg, länkar och knappar |
+| `--color-sol` `#C98D1C` | markering av platshållare |
+| `--color-gras` `#2F4A3E` | linjer och lugna ytor |
+
+Typsnittet är **Archivo**, ett variabelt typsnitt. Rubriker använder en bredare
+skärning av samma typsnitt, vilket ger webbplatsen sin karaktär utan att en
+extra typsnittsfil behöver laddas.
+
+---
+
+## Tillgänglighet
+
+Webbplatsen är byggd mot WCAG 2.2 AA:
+
+- Semantisk HTML och korrekt rubriknivåordning
+- Hela webbplatsen går att använda med tangentbord
+- Synlig fokusmarkering
+- "Hoppa till innehållet"-länk först på sidan
+- Mobilmenyn håller kvar fokus och stängs med Escape
+- Formulärfel kopplas till rätt fält och läses upp av skärmläsare
+- Alla bilder har beskrivande alt-text på svenska
+- Respekterar `prefers-reduced-motion`
+
+---
+
+## Bilder och upphovsrätt
+
+Bilderna som används just nu kommer från [Unsplash](https://unsplash.com) och
+används enligt Unsplash-licensen. **De föreställer inte SSFS medlemmar eller
+SSFS verksamhet** – de är tillfälliga illustrationer tills föreningen har egna
+foton. Fotografens namn visas i bildens hörn.
+
+Byt ut dem mot föreningens egna bilder så snart det går. Se instruktionen ovan.

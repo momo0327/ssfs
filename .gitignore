@@ -39,3 +39,11 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Miljövariabler – aldrig i versionshantering
+.env
+.env.local
+.env*.local
+
+# Skärmbilder från visuell granskning
+.screens/*.png
