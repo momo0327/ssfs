@@ -99,7 +99,7 @@ Det här behöver styrelsen fylla i:
 
 ## Kontaktformuläret
 
-Formuläret på `/kontakt` skickar e-post via [Resend](https://resend.com).
+Formuläret på `/kontakt` skickar e-post via [SendGrid](https://sendgrid.com).
 Gratisnivån räcker gott för en förening.
 
 **Formuläret påstår aldrig att ett meddelande skickats om e-posttjänsten inte
@@ -108,20 +108,27 @@ och ber besökaren mejla föreningen direkt.
 
 ### Så kopplar du på e-post
 
-1. Skapa ett konto på [resend.com](https://resend.com)
-2. Lägg till och verifiera föreningens domän under **Domains**
-3. Skapa en API-nyckel under **API Keys**
+1. Skapa ett konto på [sendgrid.com](https://sendgrid.com)
+2. Verifiera avsändaradressen under **Settings → Sender Authentication**.
+   Välj **Domain Authentication** om föreningen har en egen domän – det ger
+   bäst leveranssäkerhet. Har ni ingen domän ännu går **Single Sender
+   Verification** bra: då verifierar ni en enskild e-postadress.
+3. Skapa en API-nyckel under **Settings → API Keys**. Välj **Restricted
+   Access** och ge den bara behörigheten **Mail Send**.
 4. Fyll i `.env.local`:
 
 ```env
-RESEND_API_KEY="re_..."
+SENDGRID_API_KEY="SG...."
 KONTAKT_MOTTAGARE="styrelsen@ssfs.se"
 KONTAKT_AVSANDARE="webbformular@ssfs.se"
-NEXT_PUBLIC_SITE_URL="https://www.ssfs.se"
+NEXT_PUBLIC_SITE_URL="https://ssfs-six.vercel.app"
 ```
 
-`KONTAKT_AVSANDARE` måste tillhöra den verifierade domänen. Flera mottagare
-separeras med komma.
+`KONTAKT_AVSANDARE` måste vara verifierad i SendGrid, annars avvisas
+utskicket. Flera mottagare separeras med komma.
+
+Samma variabler behöver läggas in i Vercel under
+**Settings → Environment Variables**, annars fungerar formuläret bara lokalt.
 
 > **Lägg aldrig `.env.local` i Git och dela den aldrig.** Den är redan
 > undantagen i `.gitignore`.
