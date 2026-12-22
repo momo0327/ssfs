@@ -51,17 +51,24 @@ function valj(eget: Bild, reserv: Bild): Bild {
 
 export const bilder = {
   /** Startsidans hero: en ledare hjälper en pojke med läxorna. */
+  /**
+   * Startsidans hero.
+   *
+   * Reservbilden visar ett barn som arbetar koncentrerat i ett klassrum.
+   * Den föreställer INTE SSFS verksamhet eller medlemmar – den används
+   * tills föreningens egna foton kan publiceras.
+   */
   hero: valj(
     {
-    src: "/img/laxhjalp-handledning.jpg",
-    alt: "En ledare lutar sig över bordet och hjälper en pojke som skriver i sin arbetsbok under läxhjälpen.",
-    fokus: "55% 40%",
+      src: "/img/laxhjalp-handledning.jpg",
+      alt: "En ledare lutar sig över bordet och hjälper en pojke som skriver i sin arbetsbok under läxhjälpen.",
+      fokus: "55% 40%",
     },
     {
-      src: u("1788882681162-41c2fc0d7594"),
-      alt: "En vuxen sitter vid ett bord tillsammans med en grupp barn som arbetar med papper och pennor.",
-      foto: { av: "", kalla: "Unsplash" },
-      fokus: "50% 45%",
+      src: u("1588072432836-e10032774350"),
+      alt: "En pojke i glasögon sitter vid ett bord i ett klassrum och arbetar koncentrerat i sin bok tillsammans med andra barn.",
+      foto: { av: "CDC", kalla: "Unsplash" },
+      fokus: "60% 45%",
     }
   ),
 
