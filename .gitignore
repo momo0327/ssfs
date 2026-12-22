@@ -49,7 +49,8 @@ next-env.d.ts
 # Skärmbilder från visuell granskning
 .screens/*.png
 
-# Föreningens egna foton – ligger lokalt tills samtycke är bekräftat
-public/img/*.jpg
+# Lokal säkerhetskopia av föreningens foton (originalen)
 .bilder-ssfs/
+
+# Hjälpskript för visuell granskning
 .screens/

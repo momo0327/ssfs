@@ -15,21 +15,21 @@
  *  Beskärning, bildstorlekar och laddning sköts automatiskt.
  *
  *  OM PERSONUPPGIFTER: bilderna föreställer identifierbara barn och
- *  ungdomar. Föreningen ansvarar för att det finns samtycke från
- *  vårdnadshavare för publicering på webben. Ska en bild tas bort
- *  räcker det att byta ut raden nedan.
+ *  ungdomar och publiceras med föreningens godkännande. Ett samtycke kan
+ *  tas tillbaka – ska en bild tas bort räcker det att byta ut raden nedan
+ *  och radera filen ur /public/img/.
  * ────────────────────────────────────────────────────────────────
  */
 
 /**
- * ⚠️  SÄTT TILL `true` NÄR SAMTYCKE FRÅN VÅRDNADSHAVARE ÄR BEKRÄFTAT.
+ * Styr vilka bilder webbplatsen visar.
  *
- * `false` → webbplatsen visar tillfälliga Unsplash-bilder.
- * `true`  → webbplatsen visar föreningens egna foton i /public/img/.
+ * `true`  → föreningens egna foton i /public/img/ (nuvarande läge).
+ * `false` → tillfälliga Unsplash-bilder.
  *
- * Föreningens foton föreställer identifierbara barn och ungdomar. De får
- * publiceras först när vårdnadshavare har lämnat samtycke. Filerna ligger
- * kvar lokalt och är undantagna i .gitignore tills dess.
+ * Föreningen har bekräftat att de egna fotona får publiceras. Bilderna
+ * föreställer identifierbara barn och ungdomar, så ska en enskild bild
+ * tas bort byter man ut raden för den bilden nedan.
  */
 export const ANVAND_EGNA_FOTON = true;
 

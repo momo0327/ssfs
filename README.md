@@ -93,7 +93,6 @@ Det här behöver styrelsen fylla i:
 - [ ] Länkar till Facebook och Instagram
 - [ ] Ersätt exempelnyheterna i `content/nyheter.ts` med riktiga nyheter
 - [ ] Granska integritetspolicyn
-- [ ] Kontrollera att det finns samtycke för publicering av samtliga bilder
 
 ---
 
@@ -207,22 +206,19 @@ Webbplatsen är byggd mot WCAG 2.2 AA:
 ## Bilder och upphovsrätt
 
 Föreningens egna foton ligger i `public/img/` och är nedskalade till högst
-1600 pixlar.
+1600 pixlar så att sidorna laddar snabbt.
 
-**Fotona är med flit undantagna från versionshanteringen.** De föreställer
-identifierbara barn och ungdomar och får publiceras först när vårdnadshavare
-har lämnat samtycke. Därför ligger de bara lokalt, och `.gitignore` hindrar
-att de laddas upp.
+Föreningen har bekräftat att bilderna får publiceras på webben.
 
-Så här gör ni när samtycket är klart:
+Bilderna föreställer identifierbara barn och ungdomar. Ett samtycke kan tas
+tillbaka: behöver en bild tas bort räcker det att byta ut raden i
+`content/bilder.ts` – se instruktionen överst i den filen – och ta bort
+filen ur `public/img/`.
 
-1. Kontrollera att det finns samtycke för varje person som syns på bilderna
-2. Ta bort raden `public/img/*.jpg` ur `.gitignore`
-3. Kontrollera att `ANVAND_EGNA_FOTON` överst i `content/bilder.ts` är `true`
-4. Lägg till och publicera
-
-Tills dess visar den publicerade webbplatsen tillfälliga Unsplash-bilder,
-medan er egen utvecklingsmiljö visar föreningens foton.
+Flaggan `ANVAND_EGNA_FOTON` överst i `content/bilder.ts` styr vilka bilder
+webbplatsen visar. Den är `true`, alltså föreningens egna foton. Sätts den
+till `false` visas tillfälliga Unsplash-bilder i stället, utan att något
+annat behöver ändras.
 
 Logotypen (`public/img/ssfs-logotyp.png`) innehåller inga personuppgifter och
 publiceras som vanligt. Den används både i sidhuvudet, sidfoten och som
