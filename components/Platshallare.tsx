@@ -35,7 +35,7 @@ export function Platshallare({
 /** Informationsruta för längre platshållartexter. */
 export function PlatshallarNotis({ children }: { children: React.ReactNode }) {
   return (
-    <p className="border-l-[3px] border-[#C98D1C] bg-[#C98D1C]/8 px-4 py-3 text-[0.9rem] leading-relaxed text-[#55605A]">
+    <p className="border-l-[3px] border-[#C98D1C] bg-[#C98D1C]/8 px-4 py-3 text-[0.9rem] leading-relaxed text-[#515C6E]">
       <span className="font-semibold text-[#8A6212]">Att komplettera: </span>
       {children}
     </p>

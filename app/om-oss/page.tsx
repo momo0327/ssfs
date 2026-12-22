@@ -31,7 +31,7 @@ export default function OmOssSida() {
               rubrik={omOss.historia.rubrik}
             />
             <Foto
-              bild={bilder.barnOchUngdom}
+              bild={bilder.studiebord}
               sizes="(min-width: 1024px) 38vw, 100vw"
               className="mt-10 aspect-[4/3] w-full"
             />
@@ -40,7 +40,7 @@ export default function OmOssSida() {
           <div className="lg:col-span-6 lg:col-start-7">
             <div className="matt space-y-5">
               {omOss.historia.stycken.map((s, i) => (
-                <p key={i} className="t-brod text-[#3A443E]">
+                <p key={i} className="t-brod text-[#2E3A4D]">
                   {s}
                 </p>
               ))}
@@ -61,7 +61,7 @@ export default function OmOssSida() {
               etikett={omOss.syfte.etikett}
               rubrik={omOss.syfte.rubrik}
             />
-            <p className="t-brod mt-5 max-w-[46ch] text-[#C3CCC7]">
+            <p className="t-brod mt-5 max-w-[46ch] text-[#C2CCDA]">
               {omOss.syfte.text}
             </p>
           </div>
@@ -71,7 +71,7 @@ export default function OmOssSida() {
               etikett={omOss.vision.etikett}
               rubrik={omOss.vision.rubrik}
             />
-            <p className="t-brod mt-5 max-w-[46ch] text-[#C3CCC7]">
+            <p className="t-brod mt-5 max-w-[46ch] text-[#C2CCDA]">
               {omOss.vision.text}
             </p>
           </div>
@@ -84,15 +84,16 @@ export default function OmOssSida() {
           <Oppning
             etikett={omOss.varderingar.etikett}
             rubrik={omOss.varderingar.rubrik}
+            ingress={omOss.varderingar.ingress}
           />
-          <dl className="mt-12 grid gap-x-12 gap-y-0 border-t border-[#D8D5C9] md:mt-16 md:grid-cols-2">
+          <dl className="mt-12 grid gap-x-12 gap-y-0 border-t border-[#D7DCE4] md:mt-16 md:grid-cols-2">
             {omOss.varderingar.lista.map((v) => (
               <div
                 key={v.titel}
-                className="border-b border-[#D8D5C9] py-7 md:py-9"
+                className="border-b border-[#D7DCE4] py-7 md:py-9"
               >
                 <dt className="t-underrubrik">{v.titel}</dt>
-                <dd className="t-brod mt-2.5 max-w-[48ch] text-[#55605A]">
+                <dd className="t-brod mt-2.5 max-w-[48ch] text-[#515C6E]">
                   {v.text}
                 </dd>
               </div>
@@ -102,7 +103,7 @@ export default function OmOssSida() {
       </Sektion>
 
       {/* Styrelsen */}
-      <Sektion tat className="border-t border-[#D8D5C9]">
+      <Sektion tat className="border-t border-[#D7DCE4]">
         <div className="ram grid gap-10 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-5">
             <Oppning
@@ -113,7 +114,7 @@ export default function OmOssSida() {
           </div>
 
           <div className="lg:col-span-6 lg:col-start-7">
-            <ul className="divide-y divide-[#D8D5C9] border-y border-[#D8D5C9]">
+            <ul className="divide-y divide-[#D7DCE4] border-y border-[#D7DCE4]">
               {omOss.styrelse.poster.map((p) => (
                 <li
                   key={p.roll}
@@ -134,7 +135,7 @@ export default function OmOssSida() {
       </Sektion>
 
       {/* Föreningens arbete */}
-      <Sektion tat className="border-t border-[#D8D5C9]">
+      <Sektion tat className="border-t border-[#D7DCE4]">
         <div className="ram grid gap-10 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-5">
             <Oppning
@@ -144,7 +145,7 @@ export default function OmOssSida() {
           </div>
           <div className="matt space-y-5 lg:col-span-6 lg:col-start-7">
             {omOss.arbete.stycken.map((s, i) => (
-              <p key={i} className="t-brod text-[#3A443E]">
+              <p key={i} className="t-brod text-[#2E3A4D]">
                 {s}
               </p>
             ))}

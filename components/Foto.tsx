@@ -30,7 +30,7 @@ export function Foto({
   return (
     <figure
       className={cx(
-        "overflow-hidden bg-[#16281F]",
+        "overflow-hidden bg-[#16263F]",
         // Låt anroparen styra positioneringen när bilden används som bakgrund.
         className?.includes("absolute") ? "" : "relative",
         className
@@ -50,13 +50,15 @@ export function Foto({
       {overlay && (
         <div
           aria-hidden="true"
-          className="absolute inset-0 bg-[linear-gradient(to_top,rgba(14,28,23,.94)_0%,rgba(14,28,23,.62)_42%,rgba(14,28,23,.30)_100%),linear-gradient(to_right,rgba(14,28,23,.72)_0%,rgba(14,28,23,.22)_58%,transparent_100%)]"
+          className="absolute inset-0 bg-[linear-gradient(to_top,rgba(13,27,51,.95)_0%,rgba(13,27,51,.74)_38%,rgba(13,27,51,.48)_100%),linear-gradient(to_right,rgba(13,27,51,.80)_0%,rgba(13,27,51,.34)_62%,rgba(13,27,51,.12)_100%)]"
         />
       )}
 
       {kredit && extern && bild.foto && (
-        <figcaption className="pointer-events-none absolute bottom-0 right-0 z-10 bg-[#0E1C17]/72 px-2 py-1 text-[0.63rem] font-medium leading-none text-[#A9B5AE]">
-          Foto: {bild.foto.av} / {bild.foto.kalla}
+        <figcaption className="pointer-events-none absolute bottom-0 right-0 z-10 bg-[#0D1B33]/72 px-2 py-1 text-[0.63rem] font-medium leading-none text-[#A8B6CC]">
+          {bild.foto.av
+            ? `Foto: ${bild.foto.av} / ${bild.foto.kalla}`
+            : `Foto: ${bild.foto.kalla}`}
         </figcaption>
       )}
     </figure>

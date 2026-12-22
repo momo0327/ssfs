@@ -33,7 +33,7 @@ export default function BliMedlemSida() {
               rubrik={bliMedlem.varfor.rubrik}
             />
             <Foto
-              bild={bilder.turnering}
+              bild={bilder.lagbildSommar}
               sizes="(min-width: 1024px) 38vw, 100vw"
               className="mt-10 aspect-[4/3] w-full"
             />
@@ -43,10 +43,10 @@ export default function BliMedlemSida() {
             {bliMedlem.varfor.lista.map((v, i) => (
               <div
                 key={v.titel}
-                className={`border-b border-[#D8D5C9] py-6 ${i === 0 ? "border-t pt-0 lg:pt-6" : ""}`}
+                className={`border-b border-[#D7DCE4] py-6 ${i === 0 ? "border-t pt-0 lg:pt-6" : ""}`}
               >
                 <dt className="t-underrubrik">{v.titel}</dt>
-                <dd className="t-brod mt-2 max-w-[48ch] text-[#55605A]">
+                <dd className="t-brod mt-2 max-w-[48ch] text-[#515C6E]">
                   {v.text}
                 </dd>
               </div>
@@ -65,7 +65,7 @@ export default function BliMedlemSida() {
               rubrik={bliMedlem.vemKan.rubrik}
             />
           </div>
-          <p className="t-brod matt text-[#C3CCC7] lg:col-span-6 lg:col-start-7">
+          <p className="t-brod matt text-[#C2CCDA] lg:col-span-6 lg:col-start-7">
             {bliMedlem.vemKan.text}
           </p>
         </div>
@@ -83,7 +83,7 @@ export default function BliMedlemSida() {
             {bliMedlem.steg.lista.map((s, i) => (
               <li
                 key={s.titel}
-                className="grid gap-x-8 gap-y-2 border-t border-[#D8D5C9] py-7 last:border-b md:grid-cols-[4rem_1fr] md:py-9"
+                className="grid gap-x-8 gap-y-2 border-t border-[#D7DCE4] py-7 last:border-b md:grid-cols-[4rem_1fr] md:py-9"
               >
                 <span
                   aria-hidden="true"
@@ -96,7 +96,7 @@ export default function BliMedlemSida() {
                     <span className="sr-only">Steg {i + 1}: </span>
                     {s.titel}
                   </h3>
-                  <p className="t-brod mt-2 max-w-[54ch] text-[#55605A]">
+                  <p className="t-brod mt-2 max-w-[54ch] text-[#515C6E]">
                     {s.text}
                   </p>
                 </div>
@@ -107,7 +107,7 @@ export default function BliMedlemSida() {
       </Sektion>
 
       {/* Avgift */}
-      <Sektion tat className="border-t border-[#D8D5C9] bg-[#EDEBE3]">
+      <Sektion tat className="border-t border-[#D7DCE4] bg-[#EBEDF1]">
         <div className="ram grid gap-10 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-5">
             <Oppning
@@ -119,14 +119,14 @@ export default function BliMedlemSida() {
           <div className="lg:col-span-6 lg:col-start-7">
             <PlatshallarNotis>{bliMedlem.avgift.notis}</PlatshallarNotis>
 
-            <p className="t-brod matt mt-7 border-l-[3px] border-[#1178BE] pl-4 text-[#3A443E]">
+            <p className="t-brod matt mt-7 border-l-[3px] border-[#1178BE] pl-4 text-[#2E3A4D]">
               {bliMedlem.avgift.stod}
             </p>
 
             <dl className="mt-8 space-y-3">
               <div className="flex flex-wrap items-baseline gap-x-3">
                 <dt className="t-liten font-semibold">Bankgiro</dt>
-                <dd className="t-liten text-[#55605A]">
+                <dd className="t-liten text-[#515C6E]">
                   {forening.bankgiroPlatshallare ? (
                     <Platshallare>{forening.bankgiro}</Platshallare>
                   ) : (
@@ -136,7 +136,7 @@ export default function BliMedlemSida() {
               </div>
               <div className="flex flex-wrap items-baseline gap-x-3">
                 <dt className="t-liten font-semibold">Swish</dt>
-                <dd className="t-liten text-[#55605A]">
+                <dd className="t-liten text-[#515C6E]">
                   {forening.swishPlatshallare ? (
                     <Platshallare>{forening.swish}</Platshallare>
                   ) : (
@@ -154,7 +154,7 @@ export default function BliMedlemSida() {
         <div className="ram flex flex-col items-start gap-7 md:flex-row md:items-end md:justify-between">
           <div>
             <Oppning ljus rubrik={bliMedlem.handling.rubrik} som="h2" />
-            <p className="t-brod mt-4 max-w-[44ch] text-[#A9B5AE]">
+            <p className="t-brod mt-4 max-w-[44ch] text-[#A8B6CC]">
               {bliMedlem.handling.text}
             </p>
           </div>

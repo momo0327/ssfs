@@ -28,7 +28,7 @@ export type Nyhet = {
   datum: string;
   ingress: string;
   bild: BildNyckel;
-  kategori: "Föreningsnytt" | "Match" | "Evenemang" | "Verksamhet";
+  kategori: "Föreningsnytt" | "Evenemang" | "Verksamhet";
   text: string;
 };
 
@@ -39,62 +39,62 @@ export type Nyhet = {
 
 export const nyheter: Nyhet[] = [
   {
-    slug: "sasongen-drar-igang",
-    titel: "Säsongen drar igång – nya spelare välkomna",
-    datum: "2026-11-24",
+    slug: "laxhjalpen-igang",
+    titel: "Läxhjälpen är igång tre dagar i veckan",
+    datum: "2026-12-15",
     ingress:
-      "Träningarna rullar igång för alla lag. Du som vill prova är välkommen att komma förbi utan att anmäla dig i förväg.",
-    bild: "traning",
+      "Måndagar, tisdagar och onsdagar finns vi på plats för alla som behöver stöd med skolarbetet. Du behöver inte anmäla dig i förväg.",
+    bild: "laxhjalp",
     kategori: "Verksamhet",
-    text: `Nu drar vi igång säsongen igen. Alla lag börjar träna enligt schemat, och vi har plats för fler spelare i flera åldersgrupper.
+    text: `Läxhjälpen rullar på som vanligt måndagar, tisdagar och onsdagar. Alla barn och ungdomar är välkomna, oavsett vilken skola man går i eller vilket ämne det handlar om.
 
-## Du behöver inte anmäla dig i förväg
+## Du behöver inte anmäla dig
 
-Kom till planen i träningskläder och ett par skor som går att springa i. Resten löser vi på plats. Har du inga fotbollsskor har föreningen utrustning att låna ut – säg bara till ledaren när du kommer.
+Kom förbi med det du jobbar med just nu. Har du ingen särskild läxa går det lika bra att öva på något du tycker är svårt, eller att bara sitta i lugn och ro och plugga.
 
-## Tider och plats
+## Vad vi kan hjälpa till med
 
-Aktuella träningstider får du av ledarna eller genom att höra av dig till föreningen via kontaktformuläret. Vi lägger ut schemat här så snart det är spikat för hela säsongen.
+Våra ledare hjälper till med skolarbetet i de flesta ämnen. Lika viktigt är den lugna studiemiljön och att det finns vuxna i rummet som bryr sig om hur det går.
 
-Vi ses på planen.`,
+Hör av dig till föreningen om du vill veta tider och plats.`,
   },
   {
-    slug: "arsmote-kallelse",
-    titel: "Kallelse till årsmöte",
-    datum: "2026-11-10",
+    slug: "lovaktiviteter-planeras",
+    titel: "Vi planerar aktiviteter för kommande lov",
+    datum: "2026-12-08",
     ingress:
-      "Alla medlemmar kallas till föreningens årsmöte. På årsmötet beslutar medlemmarna om verksamheten, ekonomin och styrelsen för kommande år.",
-    bild: "vuxentraning",
-    kategori: "Föreningsnytt",
-    text: `Föreningens medlemmar kallas härmed till årsmöte. Årsmötet är föreningens högsta beslutande organ, och varje medlem har en röst.
+      "Under skolloven arrangerar föreningen aktiviteter, läger och utflykter. Nu planerar vi programmet för nästa lov.",
+    bild: "utflykt",
+    kategori: "Evenemang",
+    text: `När skolan är stängd blir dagarna lätt långa. Därför arrangerar föreningen aktiviteter under loven – allt från idrott och utflykter till läger.
 
-## Det här beslutar årsmötet om
+## Varför loven är viktiga
 
-Mötet går igenom verksamhetsberättelsen och den ekonomiska redovisningen för året som gått, beslutar om ansvarsfrihet för styrelsen, fastställer medlemsavgiften för kommande säsong och väljer ny styrelse.
+Lovaktiviteterna ger barn och ungdomar möjlighet att upptäcka nya miljöer, utveckla sina intressen och skapa nya vänskapsrelationer. För många är det också veckans enda chans att komma utanför det egna området.
 
-## Vill du påverka?
+## Vill du vara med och planera?
 
-Du som är medlem kan lämna in förslag till årsmötet. Skicka ditt förslag till styrelsen i god tid före mötet, så tas det upp på dagordningen.
+Föräldrar och andra vuxna som vill hjälpa till med lovverksamheten är varmt välkomna. Det behövs både följeslagare på utflykter och personer som kan hjälpa till med planeringen.
 
-Datum, tid och plats meddelas till alla medlemmar. Har du frågor om årsmötet är du välkommen att höra av dig till styrelsen.`,
+Programmet publiceras här så snart det är klart.`,
   },
   {
     slug: "ledare-sokes",
-    titel: "Vi söker fler ledare och föräldrar som vill hjälpa till",
-    datum: "2026-10-28",
+    titel: "Vi söker fler ledare och vuxna som vill hjälpa till",
+    datum: "2026-11-28",
     ingress:
-      "Föreningen växer, och då behövs fler vuxna omkring lagen. Du behöver ingen fotbollsbakgrund – viljan att finnas där räcker långt.",
-    bild: "tranare",
+      "Verksamheten växer, och då behövs fler vuxna omkring barnen – i läxhjälpen, på helgerna och under loven.",
+    bild: "ledare",
     kategori: "Föreningsnytt",
-    text: `Allt arbete i SSFS är ideellt. Att verksamheten fungerar beror på att medlemmar och föräldrar lägger sin tid på den. Nu behöver vi bli fler.
+    text: `Allt arbete i SSFS är ideellt. Att verksamheten fungerar beror på att medlemmar, föräldrar och andra vuxna lägger sin tid på den. Nu behöver vi bli fler.
 
 ## Vad behövs?
 
-Vi söker ledare som kan vara med på träningar, men också vuxna som kan hjälpa till med annat: skjuts till matcher, kontakt med kommunen, kiosk vid hemmamatcher eller administration i kansliet.
+Vi söker personer som kan vara med i läxhjälpen, leda idrottsaktiviteter på helgerna eller följa med på utflykter under loven. Det behövs också hjälp med planering, kontakt med kommunen och administration.
 
-## Du behöver inte kunna fotboll
+## Du behöver inte vara expert
 
-Det viktigaste är att du är pålitlig och tycker om att vara runt barn och ungdomar. Föreningen hjälper dig in i rollen, och nya ledare går aldrig ensamma från början.
+Är du trygg med barn och ungdomar och kan avsätta några timmar i veckan kommer du långt. Kan du hjälpa till med matte eller svenska är det förstås extra välkommet, men det viktigaste är att du finns där.
 
 Hör av dig via kontaktformuläret så berättar vi mer.`,
   },

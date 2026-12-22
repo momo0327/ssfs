@@ -36,7 +36,7 @@ export default function NyhetsSida() {
               <Nyhetskort nyhet={ledande} format="bred" prioritera />
 
               {ovriga.length > 0 && (
-                <div className="mt-16 grid gap-12 border-t border-[#D8D5C9] pt-14 sm:grid-cols-2 lg:grid-cols-3">
+                <div className="mt-16 grid gap-12 border-t border-[#D7DCE4] pt-14 sm:grid-cols-2 lg:grid-cols-3">
                   {ovriga.map((n) => (
                     <Nyhetskort key={n.slug} nyhet={n} />
                   ))}

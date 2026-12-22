@@ -120,7 +120,7 @@ function Avsnitt({
   return (
     <section>
       <h2 className="t-underrubrik">{rubrik}</h2>
-      <div className="mt-3 space-y-4 [&_p]:t-brod [&_p]:text-[#3A443E]">
+      <div className="mt-3 space-y-4 [&_p]:t-brod [&_p]:text-[#2E3A4D]">
         {children}
       </div>
     </section>

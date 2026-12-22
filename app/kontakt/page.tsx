@@ -39,7 +39,7 @@ export default function KontaktSida() {
           <aside className="lg:col-span-4 lg:col-start-9">
             <h2 className="t-underrubrik">{kontakt.uppgifterRubrik}</h2>
 
-            <dl className="mt-6 divide-y divide-[#D8D5C9] border-y border-[#D8D5C9]">
+            <dl className="mt-6 divide-y divide-[#D7DCE4] border-y border-[#D7DCE4]">
               <Rad ikon={<Mail aria-hidden="true" className="size-4" strokeWidth={1.9} />} etikett="E-post">
                 <a href={`mailto:${forening.epost}`} className="lank break-all">
                   {forening.epostPlatshallare ? (
@@ -117,7 +117,7 @@ export default function KontaktSida() {
               </div>
             )}
 
-            <p className="t-liten mt-8 border-l-[3px] border-[#1178BE] pl-4 text-[#55605A]">
+            <p className="t-liten mt-8 border-l-[3px] border-[#1178BE] pl-4 text-[#515C6E]">
               Föreningen har inget bemannat kansli. Meddelanden läses av
               styrelsen, som svarar så snart de kan.
             </p>
@@ -141,8 +141,8 @@ function Rad({
     <div className="flex gap-3.5 py-4">
       <span className="mt-[3px] shrink-0 text-[#1178BE]">{ikon}</span>
       <div>
-        <dt className="text-[0.8rem] font-semibold text-[#55605A]">{etikett}</dt>
-        <dd className="t-liten mt-0.5 text-[#141A17]">{children}</dd>
+        <dt className="text-[0.8rem] font-semibold text-[#515C6E]">{etikett}</dt>
+        <dd className="t-liten mt-0.5 text-[#10192B]">{children}</dd>
       </div>
     </div>
   );

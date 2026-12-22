@@ -50,7 +50,7 @@ function Artikeltext({ text }: { text: string }) {
           );
         }
         return (
-          <p key={i} className="t-brod text-[#3A443E]">
+          <p key={i} className="t-brod text-[#2E3A4D]">
             {rad}
           </p>
         );
@@ -98,19 +98,19 @@ export default async function NyhetsArtikel({ params }: Props) {
               Alla nyheter
             </Link>
 
-            <p className="mt-9 flex flex-wrap items-center gap-x-3 gap-y-1 text-[0.85rem] text-[#A9B5AE]">
+            <p className="mt-9 flex flex-wrap items-center gap-x-3 gap-y-1 text-[0.85rem] text-[#A8B6CC]">
               <span className="font-semibold text-[#4FA8E0]">
                 {nyhet.kategori}
               </span>
-              <span aria-hidden="true" className="h-[3px] w-[3px] bg-[#2B4034]" />
+              <span aria-hidden="true" className="h-[3px] w-[3px] bg-[#263C5C]" />
               <time dateTime={nyhet.datum}>{datumLangt(nyhet.datum)}</time>
             </p>
 
-            <h1 className="t-rubrik mt-3 max-w-[22ch] text-[#F7F6F1]">
+            <h1 className="t-rubrik mt-3 max-w-[22ch] text-[#F7F7F4]">
               {nyhet.titel}
             </h1>
 
-            <p className="t-ingress matt-bred mt-6 text-[#C3CCC7]">
+            <p className="t-ingress matt-bred mt-6 text-[#C2CCDA]">
               {nyhet.ingress}
             </p>
           </div>
@@ -138,7 +138,7 @@ export default async function NyhetsArtikel({ params }: Props) {
 
       {/* Fler nyheter */}
       {andra.length > 0 && (
-        <Sektion tat className="border-t border-[#D8D5C9]">
+        <Sektion tat className="border-t border-[#D7DCE4]">
           <div className="ram">
             <Oppning rubrik="Fler nyheter" som="h2" />
             <div className="mt-10 grid gap-10 sm:grid-cols-2">

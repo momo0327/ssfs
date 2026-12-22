@@ -38,9 +38,9 @@ export function Nyhetskort({
       </Link>
 
       <div className={cx(bred ? "mt-5 md:mt-0 md:self-center" : "mt-5")}>
-        <p className="flex flex-wrap items-center gap-x-3 gap-y-1 text-[0.8rem] text-[#55605A]">
+        <p className="flex flex-wrap items-center gap-x-3 gap-y-1 text-[0.8rem] text-[#515C6E]">
           <span className="font-semibold text-[#1178BE]">{nyhet.kategori}</span>
-          <span aria-hidden="true" className="h-[3px] w-[3px] bg-[#D8D5C9]" />
+          <span aria-hidden="true" className="h-[3px] w-[3px] bg-[#D7DCE4]" />
           <time dateTime={nyhet.datum}>{datumLangt(nyhet.datum)}</time>
         </p>
 
@@ -58,7 +58,7 @@ export function Nyhetskort({
           </Link>
         </h3>
 
-        <p className={cx("t-brod mt-3 text-[#55605A]", bred ? "matt" : "max-w-[46ch]")}>
+        <p className={cx("t-brod mt-3 text-[#515C6E]", bred ? "matt" : "max-w-[46ch]")}>
           {nyhet.ingress}
         </p>
       </div>

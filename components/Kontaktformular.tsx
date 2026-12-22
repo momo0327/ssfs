@@ -129,7 +129,7 @@ export function Kontaktformular() {
           />
           <div>
             <h3 className="t-underrubrik">Tack, meddelandet är skickat</h3>
-            <p className="t-brod mt-2.5 max-w-[48ch] text-[#55605A]">
+            <p className="t-brod mt-2.5 max-w-[48ch] text-[#515C6E]">
               Vi har tagit emot ditt meddelande och hör av oss till den
               e-postadress du angav. Föreningen drivs ideellt, så svaret kan
               dröja någon dag.
@@ -242,8 +242,8 @@ export function Kontaktformular() {
             aria-invalid={Boolean(fel.amne)}
             aria-describedby={fel.amne ? "fel-amne" : undefined}
             className={cx(
-              "mt-2 w-full appearance-none rounded-xs border bg-white px-3.5 py-3 text-[1rem] text-[#141A17] transition-colors disabled:opacity-60",
-              fel.amne ? "border-[#B3261E]" : "border-[#C5C2B5] hover:border-[#9BA6A0]"
+              "mt-2 w-full appearance-none rounded-xs border bg-white px-3.5 py-3 text-[1rem] text-[#10192B] transition-colors disabled:opacity-60",
+              fel.amne ? "border-[#B3261E]" : "border-[#C3CAD6] hover:border-[#94A0B4]"
             )}
           >
             <option value="">Välj ämne</option>
@@ -281,7 +281,7 @@ export function Kontaktformular() {
               "mt-2 w-full rounded-xs border bg-white px-3.5 py-3 text-[1rem] leading-relaxed transition-colors disabled:opacity-60",
               fel.meddelande
                 ? "border-[#B3261E]"
-                : "border-[#C5C2B5] hover:border-[#9BA6A0]"
+                : "border-[#C3CAD6] hover:border-[#94A0B4]"
             )}
           />
           <div className="mt-1.5 flex items-start justify-between gap-4">
@@ -292,7 +292,7 @@ export function Kontaktformular() {
             )}
             <span
               id="rakn-meddelande"
-              className="shrink-0 text-[0.8rem] text-[#55605A]"
+              className="shrink-0 text-[0.8rem] text-[#515C6E]"
             >
               {varden.meddelande.length} / 4000 tecken
             </span>
@@ -328,12 +328,12 @@ export function Kontaktformular() {
               aria-describedby={fel.samtycke ? "fel-samtycke" : undefined}
               className={cx(
                 "mt-[3px] size-[1.1rem] shrink-0 rounded-xs border accent-[#1178BE]",
-                fel.samtycke ? "border-[#B3261E]" : "border-[#C5C2B5]"
+                fel.samtycke ? "border-[#B3261E]" : "border-[#C3CAD6]"
               )}
             />
             <label
               htmlFor="f-samtycke"
-              className="text-[0.9rem] leading-relaxed text-[#3A443E]"
+              className="text-[0.9rem] leading-relaxed text-[#2E3A4D]"
             >
               Jag godkänner att {forening.kortnamn} hanterar mina uppgifter för
               att kunna svara på mitt meddelande.{" "}
@@ -362,7 +362,7 @@ export function Kontaktformular() {
         {skickar ? "Meddelandet skickas." : ""}
       </p>
 
-      <p className="t-liten mt-5 max-w-[52ch] text-[#55605A]">
+      <p className="t-liten mt-5 max-w-[52ch] text-[#515C6E]">
         Vi använder bara dina uppgifter för att svara på ditt meddelande. De
         delas aldrig vidare.
       </p>
@@ -415,7 +415,7 @@ function Falt({
       <label htmlFor={`f-${id}`} className="block text-[0.9rem] font-semibold">
         {etikett}
         {valfritt && (
-          <span className="ml-2 font-normal text-[#55605A]">(valfritt)</span>
+          <span className="ml-2 font-normal text-[#515C6E]">(valfritt)</span>
         )}
       </label>
       <input
@@ -432,7 +432,7 @@ function Falt({
         aria-describedby={fel ? `fel-${id}` : undefined}
         className={cx(
           "mt-2 w-full rounded-xs border bg-white px-3.5 py-3 text-[1rem] transition-colors disabled:opacity-60",
-          fel ? "border-[#B3261E]" : "border-[#C5C2B5] hover:border-[#9BA6A0]"
+          fel ? "border-[#B3261E]" : "border-[#C3CAD6] hover:border-[#94A0B4]"
         )}
       />
       {fel && <Felrad id={`fel-${id}`}>{fel}</Felrad>}

@@ -25,11 +25,11 @@ export default function Startsida() {
 
         <div className="ram flex min-h-[clamp(32rem,84svh,46rem)] flex-col justify-end pb-16 pt-28 md:pb-24 md:pt-36">
           <div className="intro max-w-[52rem]">
-            <h1 className="t-hero whitespace-pre-line text-[#F7F6F1]">
+            <h1 className="t-hero whitespace-pre-line text-[#F7F7F4]">
               {start.hero.rubrik}
             </h1>
 
-            <p className="matt-bred mt-7 text-[1.08rem] leading-relaxed text-[#D7DDD9] md:text-[1.2rem]">
+            <p className="matt-bred mt-7 text-[1.08rem] leading-relaxed text-[#D3DBE6] md:text-[1.2rem]">
               {start.hero.ingress}
             </p>
 
@@ -61,7 +61,7 @@ export default function Startsida() {
           <div className="lg:col-span-6 lg:col-start-7">
             <div className="matt space-y-5">
               {start.introduktion.stycken.map((s, i) => (
-                <p key={i} className="t-brod text-[#3A443E]">
+                <p key={i} className="t-brod text-[#2E3A4D]">
                   {s}
                 </p>
               ))}
@@ -77,8 +77,51 @@ export default function Startsida() {
         </div>
       </Sektion>
 
+      {/* ============ VECKANS RYTM ============ */}
+      <Sektion morkt tat>
+        <div className="ram">
+          <div className="grid gap-10 lg:grid-cols-12 lg:gap-16">
+            <div className="lg:col-span-5">
+              <Oppning
+                ljus
+                etikett={start.veckan.etikett}
+                rubrik={start.veckan.rubrik}
+                ingress={start.veckan.ingress}
+              />
+            </div>
+
+            <div className="lg:col-span-6 lg:col-start-7">
+              <dl className="divide-y divide-[#263C5C] border-y border-[#263C5C]">
+                {start.veckan.punkter.map((p) => (
+                  <div
+                    key={p.vad}
+                    className="grid gap-x-8 gap-y-1 py-6 sm:grid-cols-[13rem_1fr]"
+                  >
+                    <dt className="text-[0.85rem] font-semibold text-[#4FA8E0]">
+                      {p.nar}
+                    </dt>
+                    <dd>
+                      <p className="t-bred text-[1.08rem] font-bold tracking-[-0.02em] text-[#F7F7F4]">
+                        {p.vad}
+                      </p>
+                      <p className="t-brod mt-1.5 max-w-[46ch] text-[#A8B6CC]">
+                        {p.text}
+                      </p>
+                    </dd>
+                  </div>
+                ))}
+              </dl>
+
+              <p className="t-liten mt-6 max-w-[56ch] border-l-[3px] border-[#C98D1C] pl-4 text-[#A8B6CC]">
+                {start.veckan.notis}
+              </p>
+            </div>
+          </div>
+        </div>
+      </Sektion>
+
       {/* ============ VERKSAMHET ============ */}
-      <Sektion className="border-t border-[#D8D5C9]">
+      <Sektion className="border-t border-[#D7DCE4]">
         <div className="ram">
           <div className="grid gap-10 lg:grid-cols-12 lg:gap-16">
             <div className="lg:col-span-5">
@@ -89,7 +132,7 @@ export default function Startsida() {
                   ingress={start.verksamhetTeaser.ingress}
                 />
                 <Foto
-                  bild={bilder.ungdomsmatch}
+                  bild={bilder.lokalen}
                   sizes="(min-width: 1024px) 38vw, 100vw"
                   className="mt-10 hidden aspect-[5/4] w-full lg:block"
                 />
@@ -97,22 +140,22 @@ export default function Startsida() {
             </div>
 
             <div className="lg:col-span-6 lg:col-start-7">
-              <ul className="border-t border-[#D8D5C9]">
+              <ul className="border-t border-[#D7DCE4]">
                 {verksamhet.omraden.map((o) => (
-                  <li key={o.id} className="border-b border-[#D8D5C9]">
+                  <li key={o.id} className="border-b border-[#D7DCE4]">
                     <Link
                       href={`/verksamhet#${o.id}`}
                       className="group flex items-baseline justify-between gap-6 py-6 transition-colors hover:text-[#1178BE] md:py-7"
                     >
                       <div>
                         <h3 className="t-underrubrik">{o.rubrik}</h3>
-                        <p className="t-brod mt-2 max-w-[48ch] text-[#55605A]">
+                        <p className="t-brod mt-2 max-w-[48ch] text-[#515C6E]">
                           {o.text}
                         </p>
                       </div>
                       <ArrowRight
                         aria-hidden="true"
-                        className="mt-1 size-5 shrink-0 text-[#9BA6A0] transition-transform duration-200 group-hover:translate-x-1 group-hover:text-[#1178BE]"
+                        className="mt-1 size-5 shrink-0 text-[#94A0B4] transition-transform duration-200 group-hover:translate-x-1 group-hover:text-[#1178BE]"
                         strokeWidth={1.8}
                       />
                     </Link>
@@ -133,7 +176,7 @@ export default function Startsida() {
 
       {/* ============ NYHETER ============ */}
       {ledande && (
-        <Sektion className="border-t border-[#D8D5C9]">
+        <Sektion className="border-t border-[#D7DCE4]">
           <div className="ram">
             <div className="flex flex-wrap items-end justify-between gap-6">
               <Oppning etikett="Nyheter" rubrik="Senast från föreningen" />
@@ -147,7 +190,7 @@ export default function Startsida() {
             </div>
 
             {ovriga.length > 0 && (
-              <div className="mt-14 grid gap-10 border-t border-[#D8D5C9] pt-12 sm:grid-cols-2 md:gap-12">
+              <div className="mt-14 grid gap-10 border-t border-[#D7DCE4] pt-12 sm:grid-cols-2 md:gap-12">
                 {ovriga.map((n) => (
                   <Nyhetskort key={n.slug} nyhet={n} />
                 ))}
@@ -168,7 +211,7 @@ export default function Startsida() {
             />
             <div className="matt mt-6 space-y-5">
               {start.gemenskap.stycken.map((s, i) => (
-                <p key={i} className="t-brod text-[#C3CCC7]">
+                <p key={i} className="t-brod text-[#C2CCDA]">
                   {s}
                 </p>
               ))}
@@ -177,17 +220,17 @@ export default function Startsida() {
 
           <div className="lg:col-span-6 lg:col-start-7">
             <Foto
-              bild={bilder.samling}
+              bild={bilder.flickgrupp}
               sizes="(min-width: 1024px) 46vw, 100vw"
               className="aspect-[16/10] w-full"
             />
-            <dl className="mt-10 divide-y divide-[#2B4034] border-y border-[#2B4034]">
+            <dl className="mt-10 divide-y divide-[#263C5C] border-y border-[#263C5C]">
               {start.gemenskap.punkter.map((p) => (
                 <div key={p.rubrik} className="py-5">
-                  <dt className="t-bred text-[1.02rem] font-bold tracking-[-0.02em] text-[#F7F6F1]">
+                  <dt className="t-bred text-[1.02rem] font-bold tracking-[-0.02em] text-[#F7F7F4]">
                     {p.rubrik}
                   </dt>
-                  <dd className="t-brod mt-1.5 max-w-[52ch] text-[#A9B5AE]">
+                  <dd className="t-brod mt-1.5 max-w-[52ch] text-[#A8B6CC]">
                     {p.text}
                   </dd>
                 </div>
@@ -198,7 +241,7 @@ export default function Startsida() {
       </Sektion>
 
       {/* ============ SAMARBETEN + HANDLING ============ */}
-      <Sektion tat className="border-t border-[#D8D5C9]">
+      <Sektion tat className="border-t border-[#D7DCE4]">
         <div className="ram grid gap-10 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-5">
             <Oppning

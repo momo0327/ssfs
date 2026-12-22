@@ -26,7 +26,7 @@ export default function VerksamhetSida() {
       <Sidtopp rubrik={verksamhet.rubrik} ingress={verksamhet.ingress} />
 
       {/* Snabbnavigering mellan områdena */}
-      <div className="border-b border-[#D8D5C9] bg-[#EDEBE3]">
+      <div className="border-b border-[#D7DCE4] bg-[#EBEDF1]">
         <nav aria-label="Verksamhetsområden" className="ram py-4">
           <ul className="flex flex-wrap gap-x-5 gap-y-2">
             {verksamhet.omraden.map((o) => (
@@ -58,8 +58,8 @@ export default function VerksamhetSida() {
             id={o.id}
             className={cx(
               "scroll-mt-24 py-16 md:py-24",
-              i > 0 && "border-t border-[#D8D5C9]",
-              i % 4 === 3 && "bg-[#EDEBE3]"
+              i > 0 && "border-t border-[#D7DCE4]",
+              i % 4 === 3 && "bg-[#EBEDF1]"
             )}
           >
             <div className="ram grid items-center gap-10 lg:grid-cols-12 lg:gap-16">
@@ -70,7 +70,7 @@ export default function VerksamhetSida() {
                 )}
               >
                 <Oppning etikett={o.etikett} rubrik={o.rubrik} som="h2" />
-                <p className="t-brod matt mt-5 text-[#3A443E]">{o.text}</p>
+                <p className="t-brod matt mt-5 text-[#2E3A4D]">{o.text}</p>
 
                 <ul className="mt-7 space-y-3">
                   {o.punkter.map((p) => (
@@ -80,7 +80,7 @@ export default function VerksamhetSida() {
                         className="mt-[5px] size-4 shrink-0 text-[#1178BE]"
                         strokeWidth={2.4}
                       />
-                      <span className="t-brod max-w-[44ch] text-[#3A443E]">
+                      <span className="t-brod max-w-[44ch] text-[#2E3A4D]">
                         {p}
                       </span>
                     </li>
@@ -116,7 +116,7 @@ export default function VerksamhetSida() {
               rubrik="Vill du vara med?"
               som="h2"
             />
-            <p className="t-brod mt-4 max-w-[44ch] text-[#A9B5AE]">
+            <p className="t-brod mt-4 max-w-[44ch] text-[#A8B6CC]">
               Kom och prova en träning innan du bestämmer dig. Det kostar
               ingenting och du behöver inte anmäla dig i förväg.
             </p>

@@ -13,9 +13,12 @@
  */
 
 export const forening = {
-  namn: "Somaliska Svenska Fotbollssällskapet",
+  namn: "Svensk Somaliska Fotbollsällskapet",
   kortnamn: "SSFS",
-  slogan: "Fotboll för alla, året runt",
+  slogan: "Mer än en fotbollsförening",
+
+  /** Området där verksamheten bedrivs. */
+  omrade: "Nordost",
 
   epost: "info@ssfs.se",
   epostPlatshallare: true,
@@ -26,7 +29,7 @@ export const forening = {
   adress: {
     gata: "Föreningsgatan 1",
     postnummer: "424 00",
-    ort: "Angered",
+    ort: "Göteborg",
     kommun: "Göteborgs stad",
     platshallare: true,
   },

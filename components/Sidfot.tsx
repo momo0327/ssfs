@@ -15,11 +15,11 @@ export function Sidfot() {
         <div className="grid gap-10 md:grid-cols-12 md:gap-8">
           {/* Identitet */}
           <div className="md:col-span-5 lg:col-span-4">
-            <Logotyp variant="ljus" className="h-11 w-auto" />
-            <p className="mt-5 t-bred text-[1.15rem] font-bold leading-tight tracking-[-0.03em] text-[#F7F6F1]">
+            <Logotyp className="h-12" />
+            <p className="mt-5 t-bred text-[1.15rem] font-bold leading-tight tracking-[-0.03em] text-[#F7F7F4]">
               {forening.namn}
             </p>
-            <p className="t-liten mt-3 max-w-[30ch] text-[#A9B5AE]">
+            <p className="t-liten mt-3 max-w-[30ch] text-[#A8B6CC]">
               Ideell förening. All verksamhet drivs av medlemmarnas eget arbete.
             </p>
 
@@ -50,7 +50,7 @@ export function Sidfot() {
             aria-label="Sidfotsmeny"
             className="md:col-span-3 lg:col-span-3 lg:col-start-6"
           >
-            <h2 className="text-[0.8rem] font-bold tracking-[0.04em] text-[#A9B5AE]">
+            <h2 className="text-[0.8rem] font-bold tracking-[0.04em] text-[#A8B6CC]">
               Genvägar
             </h2>
             <ul className="mt-4 space-y-2.5">
@@ -66,10 +66,10 @@ export function Sidfot() {
 
           {/* Kontakt */}
           <div className="md:col-span-4">
-            <h2 className="text-[0.8rem] font-bold tracking-[0.04em] text-[#A9B5AE]">
+            <h2 className="text-[0.8rem] font-bold tracking-[0.04em] text-[#A8B6CC]">
               Kontakt
             </h2>
-            <ul className="mt-4 space-y-3.5 text-[#F7F6F1]">
+            <ul className="mt-4 space-y-3.5 text-[#F7F7F4]">
               <li className="flex items-start gap-2.5">
                 <Mail
                   aria-hidden="true"
@@ -107,7 +107,7 @@ export function Sidfot() {
                   className="mt-[3px] size-4 shrink-0 text-[#4FA8E0]"
                   strokeWidth={1.8}
                 />
-                <address className="t-liten not-italic text-[#A9B5AE]">
+                <address className="t-liten not-italic text-[#A8B6CC]">
                   {forening.adress.platshallare ? (
                     <Platshallare>
                       {forening.adress.gata}, {forening.adress.postnummer}{" "}
@@ -127,7 +127,7 @@ export function Sidfot() {
         </div>
 
         {/* Nedre rad */}
-        <div className="mt-12 flex flex-col gap-3 border-t border-[#2B4034] pt-6 text-[0.8rem] text-[#A9B5AE] sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-12 flex flex-col gap-3 border-t border-[#263C5C] pt-6 text-[0.8rem] text-[#A8B6CC] sm:flex-row sm:items-center sm:justify-between">
           <p>
             © {ar} {forening.namn}
           </p>

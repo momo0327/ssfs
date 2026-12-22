@@ -5,8 +5,9 @@
  *  All text på webbplatsens sidor finns här. Ändra texten mellan
  *  citattecknen och spara. Layouten anpassar sig automatiskt.
  *
- *  ⚠️  Texter markerade med  /* PLATSHÅLLARE */ /* måste granskas och
- *  bekräftas av styrelsen innan webbplatsen publiceras.
+ *  Texterna bygger på föreningens egen beskrivning av verksamheten.
+ *  Uppgifter som ännu inte är bekräftade är markerade med
+ *  /* PLATSHÅLLARE */ /* och visas med en tydlig markering på webbplatsen.
  * ────────────────────────────────────────────────────────────────
  */
 
@@ -14,50 +15,77 @@
 
 export const start = {
   hero: {
-    rubrik: "Fotboll för alla,\nhela året,\nhela stan.",
+    rubrik: "Mer än en\nfotbollsförening.",
     ingress:
-      "Somaliska Svenska Fotbollssällskapet är en ideell förening som samlar barn, ungdomar och vuxna kring fotbollen. Hos oss spelar det ingen roll var du kommer ifrån – det spelar roll att du kommer.",
-    primarKnapp: { titel: "Bli medlem", href: "/bli-medlem" },
+      "Svensk Somaliska Fotbollsällskapet är en ideell förening i Nordost. Vi erbjuder läxhjälp, idrott och lovaktiviteter för barn och ungdomar – en mötesplats för gemenskap, utveckling och framtidstro.",
+    primarKnapp: { titel: "Vår verksamhet", href: "/verksamhet" },
     sekundarKnapp: { titel: "Läs mer om oss", href: "/om-oss" },
   },
 
   introduktion: {
-    etikett: "Vilka vi är",
-    rubrik: "En förening byggd av dem som spelar i den",
+    etikett: "Om föreningen",
+    rubrik: "Ett socialt engagemang som sträcker sig långt utanför planen",
     stycken: [
-      "SSFS startade som en samling spelare som ville ha någonstans att spela – och som insåg att det behövdes mer än en plan. Idag är vi en förening med träningar, lag och en styrelse som drivs helt av medlemmarnas eget arbete.",
-      "Vi tror att fotbollen gör mest nytta när den är tillgänglig. Därför håller vi avgifterna låga, lånar ut utrustning till den som behöver och ser till att det alltid finns en vuxen på plats som kan svenska, somaliska eller bådadera.",
+      "Svensk Somaliska Fotbollsällskapet är en ideell förening verksam i Nordost med ett starkt socialt engagemang för barn och ungdomar. Vi arbetar för att skapa en trygg, inkluderande och meningsfull fritid där varje individ får möjlighet att utvecklas, känna gemenskap och växa utifrån sina egna förutsättningar.",
+      "Även om fotbollen är en viktig del av vår identitet sträcker sig vårt engagemang långt utanför fotbollsplanen. Genom att kombinera utbildning, idrott, sociala aktiviteter och förebyggande ungdomsarbete vill vi bidra till en positiv och hållbar samhällsutveckling.",
     ],
     lank: { titel: "Mer om föreningen", href: "/om-oss" },
   },
 
   verksamhetTeaser: {
-    etikett: "Verksamhet",
+    etikett: "Vår verksamhet",
     rubrik: "Det här gör vi",
     ingress:
-      "Verksamheten bygger på regelbundna träningar och på att det ska vara lätt att komma igång – oavsett om du har spelat i tio år eller aldrig provat.",
+      "Verksamheten vilar på fyra delar som hänger ihop: skolarbetet i veckan, idrotten på helgerna, aktiviteterna under loven och den trygga mötesplatsen som binder ihop allt.",
     lank: { titel: "Se hela verksamheten", href: "/verksamhet" },
   },
 
+  /** Veckans fasta hållpunkter – det konkreta en förälder vill veta. */
+  veckan: {
+    etikett: "Varje vecka",
+    rubrik: "Så ser veckan ut",
+    ingress:
+      "Läxhjälpen är verksamhetens ryggrad. Under helgerna är det idrott och fysisk aktivitet.",
+    punkter: [
+      {
+        nar: "Måndag, tisdag och onsdag",
+        vad: "Läxhjälp",
+        text: "Stöd med skolarbetet i en lugn studiemiljö, med vuxna som hjälper till.",
+      },
+      {
+        nar: "Helger",
+        vad: "Idrott och hälsa",
+        text: "Fotboll, inomhusfotboll och andra fysiska aktiviteter.",
+      },
+      {
+        nar: "Skollov",
+        vad: "Lovaktiviteter, läger och utflykter",
+        text: "Varierade aktiviteter och nya miljöer när skolan är stängd.",
+      },
+    ],
+    notis:
+      "Exakta tider och platser bekräftas av föreningen. Hör av dig så berättar vi var och när verksamheten pågår just nu.",
+  },
+
   gemenskap: {
-    etikett: "Gemenskap",
-    rubrik: "Planen är den enklaste vägen in i ett sammanhang",
+    etikett: "Vårt samhällsuppdrag",
+    rubrik: "En bro mellan unga, familjer och samhället",
     stycken: [
-      "För många av våra medlemmar är träningen veckans fasta punkt. Det är där man lär känna folk, övar svenska utan att tänka på det och får vuxna omkring sig som bryr sig om hur det går i skolan.",
-      "Föreningen är öppen för alla oavsett bakgrund, kön eller tidigare erfarenhet. Vi arbetar aktivt mot diskriminering, och alla ledare följer föreningens uppförandekod.",
+      "Vi vill vara en positiv kraft i lokalsamhället och en bro mellan barn, ungdomar, familjer och det övriga samhället. Genom vårt engagemang vill vi stärka ungas känsla av tillhörighet, främja delaktighet och skapa bättre förutsättningar för deras framtid.",
+      "Vi ser varje barn och ungdom som en tillgång för samhället. Därför arbetar vi för att uppmuntra deras ambitioner, utveckla deras förmågor och inspirera dem till att göra positiva livsval.",
     ],
     punkter: [
       {
-        rubrik: "Språk som inte stänger ute",
-        text: "Ledare och styrelse talar både svenska och somaliska. Föräldrar ska kunna ställa sina frågor på det språk de är trygga med.",
+        rubrik: "Trygga mötesplatser",
+        text: "Vi arbetar aktivt för att skapa platser där barn och ungdomar känner sig sedda, hörda och delaktiga.",
       },
       {
-        rubrik: "Låga trösklar",
-        text: "Vi lånar ut skor och utrustning, och ingen ska behöva avstå från att spela på grund av avgiften. Hör av er till styrelsen.",
+        rubrik: "Förebyggande arbete",
+        text: "Genom meningsfulla fritidsaktiviteter och positiva förebilder vill vi förebygga utanförskap, segregation, social isolering och ungdomskriminalitet.",
       },
       {
-        rubrik: "Föräldrar är med",
-        text: "Föreningen drivs av medlemmarna. Den som vill hjälpa till med körning, kiosk eller kansli är välkommen – det krävs ingen fotbollsbakgrund.",
+        rubrik: "Långsiktigt engagemang",
+        text: "Vi är övertygade om att tidiga insatser, utbildning, idrott och stark social gemenskap är viktiga nycklar till en bättre framtid.",
       },
     ],
   },
@@ -66,8 +94,7 @@ export const start = {
     etikett: "Samarbeten",
     rubrik: "Vi växer tillsammans med andra",
     ingress:
-      "SSFS samarbetar med lokala aktörer, föreningar och kommunen. Vill ni stötta verksamheten eller samarbeta kring ett projekt – hör av er.",
-    /* PLATSHÅLLARE: lägg till bekräftade samarbetspartners i content/partners.ts */
+      "SSFS samarbetar med lokala aktörer, skolor, föreningar och kommunen. Vill ni stötta verksamheten eller samarbeta kring ett projekt – hör av er.",
     lank: { titel: "Kontakta oss om samarbete", href: "/kontakt" },
   },
 };
@@ -77,51 +104,64 @@ export const start = {
 export const omOss = {
   rubrik: "Om SSFS",
   ingress:
-    "Somaliska Svenska Fotbollssällskapet är en ideell förening. Vi finns för att fotbollen ska vara tillgänglig för alla som vill spela – och för att det som byggs runt planen är minst lika viktigt som det som händer på den.",
+    "Svensk Somaliska Fotbollsällskapet är en ideell förening verksam i Nordost med ett starkt socialt engagemang för barn och ungdomar. Vi är mer än en fotbollsförening – vi är en mötesplats för gemenskap, utveckling och framtidstro.",
 
   historia: {
-    etikett: "Vår historia",
-    rubrik: "Det började med en plan och ett behov",
+    etikett: "Vilka vi är",
+    rubrik: "En förening som ser hela barnet",
     stycken: [
-      /* PLATSHÅLLARE: ersätt med föreningens egen historia. */
-      "Föreningen bildades av spelare och föräldrar som ville skapa ett självklart sammanhang för fotboll i närområdet. Från början handlade det om att få ihop tillräckligt många för en match. Efter hand växte det till organiserade träningar, lag och en styrelse.",
-      "Sedan dess har föreningen vuxit, men grundtanken är densamma: en plats där alla får plats, där ledarna känner spelarna vid namn och där det finns vuxna att prata med också när det inte handlar om fotboll.",
+      "Vi arbetar för att skapa en trygg, inkluderande och meningsfull fritid där varje individ får möjlighet att utvecklas, känna gemenskap och växa utifrån sina egna förutsättningar.",
+      "Även om fotbollen är en viktig del av vår identitet sträcker sig vårt engagemang långt utanför fotbollsplanen. Genom att kombinera utbildning, idrott, sociala aktiviteter och förebyggande ungdomsarbete vill vi bidra till en positiv och hållbar samhällsutveckling.",
     ],
     notis:
-      "Texten ovan är en preliminär beskrivning. Styrelsen fyller i föreningens faktiska historia, bildandeår och milstolpar innan publicering.",
+      "Föreningens bildandeår och historik fylls i av styrelsen innan publicering.",
   },
 
   syfte: {
-    etikett: "Vårt syfte",
+    etikett: "Vårt samhällsuppdrag",
     rubrik: "Varför föreningen finns",
-    text: "SSFS ska erbjuda meningsfull fritid genom fotboll, stärka gemenskapen mellan människor med olika bakgrund och vara en trygg plats för barn och unga. Föreningen är partipolitiskt och religiöst obunden.",
+    text: "Vi vill vara en positiv kraft i lokalsamhället och en bro mellan barn, ungdomar, familjer och det övriga samhället. Vi ser varje barn och ungdom som en tillgång för samhället, och arbetar för att uppmuntra deras ambitioner, utveckla deras förmågor och inspirera dem till att göra positiva livsval.",
   },
 
   vision: {
     etikett: "Vår vision",
     rubrik: "Dit vi är på väg",
-    text: "Att vara en självklar förening i närområdet – med verksamhet året runt, egna utbildade ledare och en gemenskap som sträcker sig långt utanför planen.",
+    text: "Ett tryggt, inkluderande och sammanhållet samhälle där alla barn och ungdomar får möjlighet att lyckas i skolan, utvecklas som individer och bli aktiva och ansvarstagande samhällsmedborgare.",
   },
 
   varderingar: {
-    etikett: "Våra värderingar",
-    rubrik: "Vad vi håller fast vid",
+    etikett: "Vår värdegrund",
+    rubrik: "Vad vi står för",
+    ingress:
+      "Svensk Somaliska Fotbollsällskapet står för demokrati, jämlikhet, jämställdhet, respekt och alla människors lika värde. Vi tror på ett samhälle där alla barn och ungdomar, oavsett kön, kulturell bakgrund, religion eller ekonomiska förutsättningar, har rätt till en trygg uppväxt och möjlighet att förverkliga sina drömmar.",
     lista: [
       {
-        titel: "Alla får plats",
-        text: "Föreningen är öppen oavsett bakgrund, kön, religion eller tidigare erfarenhet. Ekonomi ska inte avgöra vem som får spela.",
+        titel: "Trygghet och gemenskap",
+        text: "Varje barn ska känna sig sedd, hörd och delaktig hos oss.",
       },
       {
-        titel: "Respekt i varje möte",
-        text: "Mot medspelare, motståndare, domare och ledare. Uppförandekoden gäller alla i föreningen, även på sidlinjen.",
+        titel: "Respekt och ömsesidig förståelse",
+        text: "Mot varandra, mot ledare och mot alla vi möter i verksamheten.",
       },
       {
-        titel: "Glädjen först",
-        text: "Vi utvecklar spelare, men resultatet är aldrig viktigare än att det är roligt att komma på träningen.",
+        titel: "Jämställdhet och inkludering",
+        text: "Verksamheten är öppen oavsett kön, bakgrund, religion eller ekonomi.",
       },
       {
-        titel: "Vi gör det tillsammans",
-        text: "Föreningen drivs ideellt. Allt som fungerar fungerar för att medlemmar lägger sin tid på det.",
+        titel: "Integration och samhällsdelaktighet",
+        text: "Vi är en bro mellan unga, familjer och det övriga samhället.",
+      },
+      {
+        titel: "Utbildning och personlig utveckling",
+        text: "Skolgången är viktig. Vi stöttar den varje vecka.",
+      },
+      {
+        titel: "Hälsa och meningsfull fritid",
+        text: "Fysisk och psykisk hälsa genom idrott och aktiviteter.",
+      },
+      {
+        titel: "Ansvarstagande och framtidstro",
+        text: "Vi uppmuntrar ungas ambitioner och tron på den egna framtiden.",
       },
     ],
   },
@@ -148,7 +188,7 @@ export const omOss = {
     rubrik: "Så arbetar vi",
     stycken: [
       "Verksamheten planeras av styrelsen tillsammans med ledarna. Årsmötet är föreningens högsta beslutande organ, och där har varje medlem en röst.",
-      "Allt arbete i föreningen är ideellt. Vi söker löpande bidrag och samarbeten för att kunna hålla avgifterna låga och verksamheten igång året runt.",
+      "Allt arbete i föreningen är ideellt. Vi söker löpande bidrag och samarbeten för att kunna hålla verksamheten igång året runt och avgifterna låga.",
     ],
   },
 };
@@ -156,85 +196,61 @@ export const omOss = {
 /* ===================== VERKSAMHET ===================== */
 
 export const verksamhet = {
-  rubrik: "Verksamhet",
+  rubrik: "Vår verksamhet",
   ingress:
-    "Fotbollen är kärnan, men verksamheten är bredare än så. Här är det föreningen gör – och hur du tar dig in i den.",
+    "Fyra delar som hänger ihop: stöd i skolarbetet, idrott och hälsa, aktiviteter under loven och en trygg mötesplats året runt.",
 
   notis:
-    "Tider, platser och åldersgrupper nedan är preliminära och bekräftas av styrelsen. Hör av dig till föreningen för aktuellt träningsschema.",
+    "Exakta tider, platser och åldersgrupper bekräftas av föreningen. Hör av dig så berättar vi vad som gäller just nu.",
 
   omraden: [
     {
-      id: "fotboll",
-      etikett: "Fotboll",
-      rubrik: "Fotbollen",
-      text: "Föreningens lag tränar och spelar regelbundet. Vi har plats för både dig som spelat länge och dig som precis börjat – det viktigaste är att du dyker upp.",
+      id: "laxhjalp",
+      etikett: "Läxhjälp",
+      rubrik: "Läxhjälp och utbildning",
+      text: "Vi erbjuder läxhjälp måndagar, tisdagar och onsdagar för att stödja barn och ungdomar i deras skolgång. Genom vägledning, motivation och en trygg studiemiljö arbetar vi för att stärka elevernas självförtroende, studieresultat och framtidstro.",
       punkter: [
-        "Lagträning under ledning av föreningens ledare",
-        "Seriespel och matcher under säsongen",
-        "Plats för nya spelare löpande under året",
+        "Läxhjälp måndag, tisdag och onsdag",
+        "Vuxna som hjälper till med skolarbetet",
+        "En lugn studiemiljö där det går att koncentrera sig",
       ],
-      bild: "ungdomsmatch" as const,
+      bild: "laxhjalp" as const,
     },
     {
-      id: "barn-och-ungdom",
-      etikett: "Barn och ungdom",
-      rubrik: "Barn- och ungdomsverksamhet",
-      text: "Barn- och ungdomsverksamheten är föreningens viktigaste uppgift. Här lär sig spelarna fotboll, men också att passa tider, ta ansvar och hålla ihop som lag.",
+      id: "idrott",
+      etikett: "Idrott och hälsa",
+      rubrik: "Idrott och hälsa",
+      text: "Under helgerna arrangerar vi fotboll, inomhusfotboll och andra fysiska aktiviteter. Genom idrotten främjar vi fysisk och psykisk hälsa, samarbete, ansvarstagande, disciplin och respekt för andra.",
       punkter: [
-        "Träning i åldersindelade grupper",
-        "Utbildade ledare som känner varje spelare",
-        "Utrustning att låna för den som behöver",
-      ],
-      bild: "tranare" as const,
-    },
-    {
-      id: "traningar",
-      etikett: "Träningar",
-      rubrik: "Träningar",
-      text: "Träningarna hålls regelbundet under veckan. Nya spelare är välkomna att komma och prova innan de bestämmer sig för medlemskap.",
-      punkter: [
-        "Fasta träningstider under säsongen",
-        "Prova på utan kostnad innan du blir medlem",
-        "Ta med vattenflaska och skor – resten löser vi",
+        "Fotboll och inomhusfotboll under helgerna",
+        "Andra fysiska aktiviteter året runt",
+        "Samarbete, disciplin och respekt för andra",
       ],
       bild: "traning" as const,
     },
     {
-      id: "turneringar",
-      etikett: "Turneringar",
-      rubrik: "Turneringar",
-      text: "Föreningen deltar i turneringar och cuper. Det är där säsongens arbete sätts på prov – och där laget blir ett lag på riktigt.",
+      id: "lovaktiviteter",
+      etikett: "Lov och läger",
+      rubrik: "Lovaktiviteter, läger och utflykter",
+      text: "Under skolloven erbjuder vi varierande och stimulerande aktiviteter, läger och utflykter. Vi vill ge barn och ungdomar möjlighet att upptäcka nya miljöer, utveckla sina intressen, skapa nya vänskapsrelationer och få positiva upplevelser.",
       punkter: [
-        "Deltagande i lokala och regionala turneringar",
-        "Gemensamma resor med lag och ledare",
-        "Föräldrar och syskon är alltid välkomna att heja",
+        "Aktiviteter under alla skollov",
+        "Läger och utflykter till nya miljöer",
+        "Nya vänskapsrelationer och positiva upplevelser",
       ],
-      bild: "turnering" as const,
-    },
-    {
-      id: "evenemang",
-      etikett: "Evenemang",
-      rubrik: "Evenemang",
-      text: "Vid sidan av fotbollen arrangerar föreningen träffar, årsmöte och tillfällen där medlemmar och familjer möts utanför planen.",
-      punkter: [
-        "Årsmöte och medlemsträffar",
-        "Säsongsavslutningar och gemensamma aktiviteter",
-        "Samarbeten med lokala aktörer i området",
-      ],
-      bild: "samling" as const,
+      bild: "utflykt" as const,
     },
     {
       id: "gemenskap",
-      etikett: "Gemenskap och integration",
-      rubrik: "Gemenskap och integration",
-      text: "Föreningen är för många den första platsen där man lär känna folk utanför skolan eller familjen. Vi tar det ansvaret på allvar.",
+      etikett: "Gemenskap",
+      rubrik: "Social gemenskap och förebyggande arbete",
+      text: "Vi arbetar aktivt för att skapa trygga mötesplatser där barn och ungdomar känner sig sedda, hörda och delaktiga. Genom meningsfulla fritidsaktiviteter, positiva förebilder och ett långsiktigt engagemang vill vi förebygga utanförskap, segregation, social isolering och ungdomskriminalitet.",
       punkter: [
-        "Ledare som talar både svenska och somaliska",
-        "Stöd till familjer som är nya i föreningslivet",
-        "Aktivt arbete mot diskriminering och utanförskap",
+        "Trygga mötesplatser där alla är välkomna",
+        "Positiva förebilder och vuxna som finns där",
+        "Förebyggande arbete mot utanförskap och kriminalitet",
       ],
-      bild: "barnOchUngdom" as const,
+      bild: "ledare" as const,
     },
   ],
 };
@@ -244,27 +260,27 @@ export const verksamhet = {
 export const bliMedlem = {
   rubrik: "Bli medlem",
   ingress:
-    "Medlemskapet ger dig en plats i laget, på träningarna och i föreningen. Du behöver inte ha spelat förut – och du behöver inte bestämma dig innan du har provat.",
+    "Medlemskapet ger dig en plats i verksamheten – läxhjälpen, idrotten och allt däremellan. Du behöver ingen tidigare erfarenhet, och du är välkommen att komma och se hur det är innan du bestämmer dig.",
 
   varfor: {
     etikett: "Varför bli medlem",
     rubrik: "Vad du får",
     lista: [
       {
-        titel: "Träning varje vecka",
-        text: "Regelbunden träning med ledare som ser dig, oavsett nivå.",
+        titel: "Stöd i skolan varje vecka",
+        text: "Läxhjälp tre dagar i veckan, med vuxna som hjälper till och följer hur det går.",
       },
       {
-        titel: "Ett lag att tillhöra",
-        text: "Matcher, turneringar och människor som räknar med att du kommer.",
+        titel: "Idrott och aktiviteter",
+        text: "Fotboll, inomhusfotboll och fysiska aktiviteter under helgerna.",
+      },
+      {
+        titel: "Lov som inte blir tomma",
+        text: "Aktiviteter, läger och utflykter när skolan är stängd.",
       },
       {
         titel: "Rösträtt på årsmötet",
         text: "Som medlem är du med och bestämmer vart föreningen ska.",
-      },
-      {
-        titel: "Försäkring under verksamheten",
-        text: "Medlemmar omfattas av idrottens försäkringsskydd vid föreningens aktiviteter.",
       },
     ],
   },
@@ -272,7 +288,7 @@ export const bliMedlem = {
   vemKan: {
     etikett: "Vem kan bli medlem",
     rubrik: "Medlemskapet är öppet",
-    text: "Alla som delar föreningens värderingar kan bli medlemmar – barn, ungdomar och vuxna, oavsett bakgrund, kön eller tidigare erfarenhet av fotboll. För barn under 18 år ansöker en vårdnadshavare.",
+    text: "Alla som delar föreningens värdegrund kan bli medlemmar – oavsett kön, kulturell bakgrund, religion eller ekonomiska förutsättningar. För barn under 18 år ansöker en vårdnadshavare.",
   },
 
   steg: {
@@ -284,8 +300,8 @@ export const bliMedlem = {
         text: "Skicka ett meddelande via kontaktformuläret eller mejla föreningen. Berätta kort vem som vill bli medlem och ungefär vilken ålder.",
       },
       {
-        titel: "Kom och prova",
-        text: "Du får komma på träning och prova innan du bestämmer dig. Det kostar ingenting.",
+        titel: "Kom och se hur det är",
+        text: "Du är välkommen att komma på läxhjälpen eller en aktivitet innan du bestämmer dig. Det kostar ingenting.",
       },
       {
         titel: "Fyll i ansökan",
@@ -293,7 +309,7 @@ export const bliMedlem = {
       },
       {
         titel: "Betala medlemsavgiften",
-        text: "När avgiften är betald är medlemskapet klart och försäkringen gäller.",
+        text: "När avgiften är betald är medlemskapet klart.",
       },
     ],
   },
@@ -303,14 +319,14 @@ export const bliMedlem = {
     rubrik: "Avgifter",
     /* PLATSHÅLLARE: faktiska avgifter fastställs av årsmötet. */
     notis:
-      "Medlemsavgiften för kommande säsong fastställs av årsmötet och publiceras här så snart beslutet är fattat. Kontakta föreningen för aktuella uppgifter.",
+      "Medlemsavgiften för kommande år fastställs av årsmötet och publiceras här så snart beslutet är fattat. Kontakta föreningen för aktuella uppgifter.",
     stod:
-      "Ingen ska behöva avstå från att spela av ekonomiska skäl. Hör av er till styrelsen om avgiften är ett hinder, så hittar vi en lösning tillsammans.",
+      "Ingen ska behöva avstå av ekonomiska skäl. Hör av er till styrelsen om avgiften är ett hinder, så hittar vi en lösning tillsammans.",
   },
 
   handling: {
     rubrik: "Redo att börja?",
-    text: "Skicka ett meddelande så hör vi av oss med träningstider och nästa steg.",
+    text: "Skicka ett meddelande så hör vi av oss med tider och nästa steg.",
     knapp: { titel: "Kontakta oss", href: "/kontakt" },
   },
 };
@@ -320,7 +336,7 @@ export const bliMedlem = {
 export const kontakt = {
   rubrik: "Kontakta oss",
   ingress:
-    "Har du en fråga om medlemskap, träningar eller samarbete? Skriv till oss så svarar vi så snart vi kan. Föreningen drivs ideellt, så svaret kan dröja någon dag.",
+    "Har du en fråga om läxhjälpen, aktiviteterna, medlemskap eller samarbete? Skriv till oss så svarar vi så snart vi kan. Föreningen drivs ideellt, så svaret kan dröja någon dag.",
   formularRubrik: "Skicka ett meddelande",
   uppgifterRubrik: "Föreningens uppgifter",
 };

@@ -8,27 +8,27 @@
    ============================================================ */
 
 @theme {
-  /* Bas */
-  --color-djup: #0E1C17;
-  --color-djup-2: #16281F;
-  --color-gras: #2F4A3E;
-  --color-kalk: #F7F6F1;
-  --color-kalk-2: #EDEBE3;
+  /* Bas – mörk marinblå botten mot ljus sida */
+  --color-djup: #0D1B33;        /* djup marinblå, webbplatsens mörka parti */
+  --color-djup-2: #16263F;      /* något ljusare marinblå */
+  --color-marin: #263C5C;       /* mellanblå för linjer på mörk botten */
+  --color-kalk: #F7F7F4;        /* ljus sidbakgrund */
+  --color-kalk-2: #EBEDF1;      /* svagt blåtonad ljus yta */
 
   /* Accenter */
-  --color-himmel: #1178BE;
-  --color-himmel-ljus: #4FA8E0;
-  --color-sol: #C98D1C;
+  --color-himmel: #1178BE;      /* webbplatsens ljusblå accent */
+  --color-himmel-ljus: #5BA8E0; /* ljusare blå mot mörk botten */
+  --color-sol: #C98D1C;         /* varm accent för markeringar */
 
   /* Text */
-  --color-text: #141A17;
-  --color-text-dampad: #55605A;
-  --color-text-invers: #F7F6F1;
-  --color-text-invers-dampad: #A9B5AE;
+  --color-text: #10192B;
+  --color-text-dampad: #515C6E;
+  --color-text-invers: #F7F7F4;
+  --color-text-invers-dampad: #A8B6CC;
 
   /* Linjer */
-  --color-linje: #D8D5C9;
-  --color-linje-mork: #2B4034;
+  --color-linje: #D7DCE4;
+  --color-linje-mork: #263C5C;
 
   /* Typsnitt */
   --font-sans: var(--font-archivo), ui-sans-serif, system-ui, sans-serif;
@@ -100,7 +100,10 @@
     font-family: var(--font-display);
     font-variation-settings: "wdth" 118;
     font-weight: 800;
-    font-size: clamp(2.6rem, 7.4vw, 6.4rem);
+    /* Storleken utgår från det längsta ordet ("fotbollsförening"),
+       så att rubriken ryms på en rad ner till små skärmar. */
+    font-size: clamp(1.95rem, 5.9vw, 5.6rem);
+    overflow-wrap: normal;
     line-height: 0.95;
     letter-spacing: -0.035em;
   }
@@ -109,7 +112,8 @@
     font-family: var(--font-display);
     font-variation-settings: "wdth" 115;
     font-weight: 800;
-    font-size: clamp(2.3rem, 5.4vw, 4.2rem);
+    font-size: clamp(1.95rem, 5.2vw, 4.2rem);
+    overflow-wrap: break-word;
     line-height: 0.98;
     letter-spacing: -0.032em;
   }
@@ -117,6 +121,7 @@
     font-family: var(--font-display);
     font-variation-settings: "wdth" 112;
     font-weight: 700;
+    overflow-wrap: break-word;
     font-size: clamp(1.9rem, 4.1vw, 3.3rem);
     line-height: 1.03;
     letter-spacing: -0.028em;
@@ -210,11 +215,11 @@
   .knapp-kontur-ljus {
     background-color: transparent;
     color: var(--color-text-invers);
-    border-color: rgba(247, 246, 241, 0.42);
+    border-color: rgba(247, 247, 244, 0.42);
   }
   .knapp-kontur-ljus:hover {
     border-color: var(--color-text-invers);
-    background-color: rgba(247, 246, 241, 0.09);
+    background-color: rgba(247, 247, 244, 0.09);
   }
 
   .knapp:disabled {
@@ -257,7 +262,7 @@
   .pa-morkt .t-ingress { color: var(--color-text-invers-dampad); }
   .pa-morkt .lank {
     color: var(--color-text-invers);
-    text-decoration-color: rgba(247,246,241,.35);
+    text-decoration-color: rgba(247,247,244,.35);
   }
   .pa-morkt .lank:hover {
     color: var(--color-himmel-ljus);

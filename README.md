@@ -93,7 +93,7 @@ Det här behöver styrelsen fylla i:
 - [ ] Länkar till Facebook och Instagram
 - [ ] Ersätt exempelnyheterna i `content/nyheter.ts` med riktiga nyheter
 - [ ] Granska integritetspolicyn
-- [ ] Byt ut Unsplash-bilderna mot föreningens egna foton
+- [ ] Kontrollera att det finns samtycke för publicering av samtliga bilder
 
 ---
 
@@ -177,11 +177,11 @@ Färger, typografi, knappar och avstånd är definierade på ett enda ställe:
 
 | | |
 |---|---|
-| `--color-djup` `#0E1C17` | mörk bottenfärg, planens gröna svärta |
-| `--color-kalk` `#F7F6F1` | sidans ljusa bakgrund |
+| `--color-djup` `#0D1B33` | mörk marinblå bottenfärg |
+| `--color-kalk` `#F7F7F4` | sidans ljusa bakgrund |
 | `--color-himmel` `#1178BE` | accentfärg, länkar och knappar |
 | `--color-sol` `#C98D1C` | markering av platshållare |
-| `--color-gras` `#2F4A3E` | linjer och lugna ytor |
+| `--color-marin` `#263C5C` | linjer på mörk botten |
 
 Typsnittet är **Archivo**, ett variabelt typsnitt. Rubriker använder en bredare
 skärning av samma typsnitt, vilket ger webbplatsen sin karaktär utan att en
@@ -206,9 +206,24 @@ Webbplatsen är byggd mot WCAG 2.2 AA:
 
 ## Bilder och upphovsrätt
 
-Bilderna som används just nu kommer från [Unsplash](https://unsplash.com) och
-används enligt Unsplash-licensen. **De föreställer inte SSFS medlemmar eller
-SSFS verksamhet** – de är tillfälliga illustrationer tills föreningen har egna
-foton. Fotografens namn visas i bildens hörn.
+Föreningens egna foton ligger i `public/img/` och är nedskalade till högst
+1600 pixlar.
 
-Byt ut dem mot föreningens egna bilder så snart det går. Se instruktionen ovan.
+**Fotona är med flit undantagna från versionshanteringen.** De föreställer
+identifierbara barn och ungdomar och får publiceras först när vårdnadshavare
+har lämnat samtycke. Därför ligger de bara lokalt, och `.gitignore` hindrar
+att de laddas upp.
+
+Så här gör ni när samtycket är klart:
+
+1. Kontrollera att det finns samtycke för varje person som syns på bilderna
+2. Ta bort raden `public/img/*.jpg` ur `.gitignore`
+3. Kontrollera att `ANVAND_EGNA_FOTON` överst i `content/bilder.ts` är `true`
+4. Lägg till och publicera
+
+Tills dess visar den publicerade webbplatsen tillfälliga Unsplash-bilder,
+medan er egen utvecklingsmiljö visar föreningens foton.
+
+Logotypen (`public/img/ssfs-logotyp.png`) innehåller inga personuppgifter och
+publiceras som vanligt. Den används både i sidhuvudet, sidfoten och som
+webbplatsens ikon i webbläsarfliken.

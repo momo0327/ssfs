@@ -85,8 +85,8 @@ export function Sidhuvud() {
     <>
       <header
         className={cx(
-          "sticky top-0 z-50 bg-[#F7F6F1]/95 backdrop-blur-[2px] transition-[border-color] duration-200",
-          scrollad ? "border-b border-[#D8D5C9]" : "border-b border-transparent"
+          "sticky top-0 z-50 bg-[#F7F7F4]/95 backdrop-blur-[2px] transition-[border-color] duration-200",
+          scrollad ? "border-b border-[#D7DCE4]" : "border-b border-transparent"
         )}
       >
         <div className="ram flex h-[4.5rem] items-center justify-between gap-4 md:h-[5.25rem]">
@@ -109,8 +109,8 @@ export function Sidhuvud() {
                     className={cx(
                       "relative block px-3 py-2 text-[0.9375rem] font-medium transition-colors",
                       aktiv(l.href)
-                        ? "text-[#141A17]"
-                        : "text-[#55605A] hover:text-[#141A17]"
+                        ? "text-[#10192B]"
+                        : "text-[#515C6E] hover:text-[#10192B]"
                     )}
                   >
                     {l.titel}
@@ -140,7 +140,7 @@ export function Sidhuvud() {
               onClick={() => setOppen((v) => !v)}
               aria-expanded={oppen}
               aria-controls="mobilmeny"
-              className="-mr-2 inline-flex items-center gap-2 rounded-xs p-2 text-[#141A17] lg:hidden"
+              className="-mr-2 inline-flex items-center gap-2 rounded-xs p-2 text-[#10192B] lg:hidden"
             >
               <span className="text-[0.9rem] font-medium">
                 {oppen ? "Stäng" : "Meny"}
@@ -168,7 +168,7 @@ export function Sidhuvud() {
         className="pa-morkt fixed left-0 right-0 top-[4.5rem] bottom-0 z-50 overflow-y-auto overscroll-contain lg:hidden"
       >
         <nav aria-label="Huvudmeny, mobil" className="ram py-6">
-          <ul className="divide-y divide-[#2B4034] border-y border-[#2B4034]">
+          <ul className="divide-y divide-[#263C5C] border-y border-[#263C5C]">
             {huvudmeny.map((l) => (
               <li key={l.href}>
                 <Link
@@ -176,7 +176,7 @@ export function Sidhuvud() {
                   aria-current={aktiv(l.href) ? "page" : undefined}
                   className={cx(
                     "flex items-baseline gap-3 py-4 t-bred text-[1.6rem] font-bold tracking-[-0.03em]",
-                    aktiv(l.href) ? "text-[#4FA8E0]" : "text-[#F7F6F1]"
+                    aktiv(l.href) ? "text-[#4FA8E0]" : "text-[#F7F7F4]"
                   )}
                 >
                   {aktiv(l.href) && (
