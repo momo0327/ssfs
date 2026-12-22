@@ -98,33 +98,36 @@ Det här behöver styrelsen fylla i:
 
 ## Kontaktformuläret
 
-Formuläret på `/kontakt` skickar e-post via [SendGrid](https://sendgrid.com).
-Gratisnivån räcker gott för en förening.
+Formuläret på `/kontakt` skickar e-post via [Resend](https://resend.com).
+Gratisnivån räcker gott för en förening: 3 000 mejl i månaden, högst 100 om
+dagen, utan att något kort behöver kopplas.
 
 **Formuläret påstår aldrig att ett meddelande skickats om e-posttjänsten inte
 är konfigurerad.** Är nycklarna inte satta svarar det med ett tydligt felmeddelande
-och ber besökaren mejla föreningen direkt.
+och ber besökaren mejla föreningen direkt. Resend rapporterar dessutom avvisade
+utskick i svaret i stället för att kasta ett fel, så koden kontrollerar svaret
+innan den bekräftar något för besökaren.
 
 ### Så kopplar du på e-post
 
-1. Skapa ett konto på [sendgrid.com](https://sendgrid.com)
-2. Verifiera avsändaradressen under **Settings → Sender Authentication**.
-   Välj **Domain Authentication** om föreningen har en egen domän – det ger
-   bäst leveranssäkerhet. Har ni ingen domän ännu går **Single Sender
-   Verification** bra: då verifierar ni en enskild e-postadress.
-3. Skapa en API-nyckel under **Settings → API Keys**. Välj **Restricted
-   Access** och ge den bara behörigheten **Mail Send**.
+1. Skapa ett konto på [resend.com](https://resend.com)
+2. Verifiera avsändaren under **Domains**. Har föreningen en egen domän
+   läggs den till där, vilket ger bäst leveranssäkerhet. Medan ni provar går
+   Resends egen testadress `onboarding@resend.dev` att använda som avsändare
+   utan någon domän alls.
+3. Skapa en API-nyckel under **API Keys** med behörigheten **Sending access**.
+   Nyckeln visas bara en gång.
 4. Fyll i `.env.local`:
 
 ```env
-SENDGRID_API_KEY="SG...."
+RESEND_API_KEY="re_...."
 KONTAKT_MOTTAGARE="styrelsen@ssfs.se"
 KONTAKT_AVSANDARE="webbformular@ssfs.se"
 NEXT_PUBLIC_SITE_URL="https://ssfs-six.vercel.app"
 ```
 
-`KONTAKT_AVSANDARE` måste vara verifierad i SendGrid, annars avvisas
-utskicket. Flera mottagare separeras med komma.
+`KONTAKT_AVSANDARE` måste tillhöra en domän som är verifierad i Resend,
+annars avvisas utskicket. Flera mottagare separeras med komma.
 
 Samma variabler behöver läggas in i Vercel under
 **Settings → Environment Variables**, annars fungerar formuläret bara lokalt.

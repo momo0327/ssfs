@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import sgMail from "@sendgrid/mail";
+import { Resend } from "resend";
 import { kontaktSchema } from "@/lib/kontaktSchema";
 import { forening } from "@/content/forening";
 
@@ -47,7 +47,7 @@ function textNod(text: string): string {
 export async function POST(req: Request) {
   // 1. Kontrollera att e-posttjänsten är konfigurerad INNAN något annat.
   //    Vi låtsas aldrig att ett meddelande har skickats.
-  const apiNyckel = process.env.SENDGRID_API_KEY;
+  const apiNyckel = process.env.RESEND_API_KEY;
   const mottagare = process.env.KONTAKT_MOTTAGARE;
   const avsandare = process.env.KONTAKT_AVSANDARE;
 
@@ -55,7 +55,7 @@ export async function POST(req: Request) {
     console.error(
       "Kontaktformuläret är inte konfigurerat. Saknade miljövariabler:",
       [
-        !apiNyckel && "SENDGRID_API_KEY",
+        !apiNyckel && "RESEND_API_KEY",
         !mottagare && "KONTAKT_MOTTAGARE",
         !avsandare && "KONTAKT_AVSANDARE",
       ].filter(Boolean).join(", ")
@@ -134,7 +134,7 @@ export async function POST(req: Request) {
   const data = resultat.data;
 
   // 4. Skicka
-  sgMail.setApiKey(apiNyckel);
+  const resend = new Resend(apiNyckel);
   const amne = rensaRubrik(data.amne);
 
   const text = [
@@ -191,28 +191,35 @@ export async function POST(req: Request) {
   }
 
   try {
-    await sgMail.send({
+    const { error } = await resend.emails.send({
       from: avsandare,
       to: mottagarlista,
       replyTo: data.epost,
       subject: `[Webbformulär] ${amne} – ${data.namn}`,
       text,
       html,
-      // Avstängd spårning: föreningen behöver den inte, och den skriver
-      // annars om länkar i mejlet.
-      trackingSettings: {
-        clickTracking: { enable: false, enableText: false },
-        openTracking: { enable: false },
-      },
     });
+
+    // Resend kastar inte vid avvisat utskick – felet kommer i svaret.
+    // Utan den här kontrollen skulle formuläret visa en falsk bekräftelse.
+    if (error) {
+      console.error("Resend kunde inte skicka meddelandet:", error);
+      return NextResponse.json(
+        {
+          ok: false,
+          fel: "sandning_misslyckades",
+          meddelande:
+            "Meddelandet kunde inte skickas just nu. Försök igen om en stund, eller mejla föreningen direkt.",
+        },
+        { status: 502 }
+      );
+    }
 
     return NextResponse.json({ ok: true });
   } catch (e) {
-    // SendGrid kastar ett fel vid avvisat utskick. Felsvaret innehåller
-    // oftast orsaken, till exempel att avsändaradressen inte är verifierad.
-    const detaljer =
-      (e as { response?: { body?: unknown } })?.response?.body ?? e;
-    console.error("SendGrid kunde inte skicka meddelandet:", detaljer);
+    // Nätverksfel eller liknande – Resend rapporterar avvisade utskick
+    // i svarets `error` ovan, inte som undantag.
+    console.error("Oväntat fel vid utskick av kontaktmeddelande:", e);
 
     return NextResponse.json(
       {
