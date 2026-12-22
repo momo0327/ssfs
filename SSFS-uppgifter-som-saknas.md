@@ -114,6 +114,33 @@ gratisnivå.)
 5. Säg till, så skickas ett riktigt testmeddelande för att kontrollera att
    det kommer fram.
 
+### Status: formuläret fungerar
+
+Kontot är upplagt och ett testmeddelande har kommit fram. Två saker
+återstår innan webbplatsen sprids bredare:
+
+**Mottagaradressen.** Meddelandena går just nu till en privat adress som
+användes vid testet. Den ska bytas mot föreningens egen adress, annars
+hamnar besökarnas frågor hos fel person. Flera mottagare kan anges med
+komma emellan.
+
+**Avsändaradressen.** Just nu används Resends delade testadress
+onboarding@resend.dev. Den fungerade för testet, men den delas med alla
+andra som provar tjänsten, vilket gör att mejlen ofta hamnar i skräpposten.
+Resend tillåter dessutom bara att testadressen skickar till kontots egen
+adress – byter ni mottagare utan att först verifiera en domän slutar
+utskicken att komma fram.
+
+Rätt ordning är därför:
+
+1. Föreningen skaffar en egen domän, till exempel ssfs.se
+2. Domänen läggs till i Resend under Domains, med de DNS-poster som visas
+3. KONTAKT_AVSANDARE ändras till exempelvis webbformular@ssfs.se
+4. KONTAKT_MOTTAGARE ändras till föreningens egen adress
+
+Allt fyra ändras i Vercel under Settings → Environment Variables. Ingen
+kod behöver röras.
+
 ### De tre värdena
 
 | Namn | Vad det ska innehålla |
