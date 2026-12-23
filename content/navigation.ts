@@ -22,6 +22,12 @@ export const huvudmeny: NavLank[] = [
  */
 export const menyHandling: NavLank = { titel: "Bli medlem", href: "/kontakt" };
 
+/** Sekundär knapp bredvid handlingsuppmaningen, samma mål. */
+export const menyHandlingSekundar: NavLank = {
+  titel: "Kontakt",
+  href: "/kontakt",
+};
+
 export const sidfotGenvagar: NavLank[] = [
   { titel: "Om oss", href: "/om-oss" },
   { titel: "Verksamhet", href: "/verksamhet" },

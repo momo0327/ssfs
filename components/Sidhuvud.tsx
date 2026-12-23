@@ -4,7 +4,11 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { Menu, X } from "lucide-react";
-import { huvudmeny, menyHandling } from "@/content/navigation";
+import {
+  huvudmeny,
+  menyHandling,
+  menyHandlingSekundar,
+} from "@/content/navigation";
 import { Ordmarke } from "./Logotyp";
 import { cx } from "@/lib/format";
 
@@ -134,6 +138,13 @@ export function Sidhuvud() {
               {menyHandling.titel}
             </Link>
 
+            <Link
+              href={menyHandlingSekundar.href}
+              className="knapp knapp-sekundar hidden !px-5 !py-2.5 lg:inline-flex"
+            >
+              {menyHandlingSekundar.titel}
+            </Link>
+
             <button
               ref={knappRef}
               type="button"
@@ -191,12 +202,17 @@ export function Sidhuvud() {
             ))}
           </ul>
 
-          <Link
-            href={menyHandling.href}
-            className="knapp knapp-primar mt-7 w-full"
-          >
-            {menyHandling.titel}
-          </Link>
+          <div className="mt-7 flex flex-col gap-3">
+            <Link href={menyHandling.href} className="knapp knapp-primar w-full">
+              {menyHandling.titel}
+            </Link>
+            <Link
+              href={menyHandlingSekundar.href}
+              className="knapp knapp-kontur-ljus w-full"
+            >
+              {menyHandlingSekundar.titel}
+            </Link>
+          </div>
         </nav>
       </div>
     </>

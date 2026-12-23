@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { forening } from "@/content/forening";
 import { Sektion } from "@/components/Sektion";
 import { Sidtopp } from "@/components/Sidtopp";
-import { Platshallare, PlatshallarNotis } from "@/components/Platshallare";
+import { Platshallare } from "@/components/Platshallare";
 
 export const metadata: Metadata = {
   title: "Integritetspolicy",
@@ -96,13 +96,6 @@ export default function IntegritetsSida() {
                 lämna in ett klagomål till Integritetsskyddsmyndigheten (IMY).
               </p>
             </Avsnitt>
-
-            <PlatshallarNotis>
-              Den här policyn är ett utkast som beskriver hur webbplatsen
-              fungerar tekniskt. Styrelsen bör granska och vid behov komplettera
-              texten – särskilt när det gäller medlemsregister och annan
-              behandling som sker utanför webbplatsen – innan den publiceras.
-            </PlatshallarNotis>
           </div>
         </div>
       </Sektion>
