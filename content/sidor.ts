@@ -275,7 +275,7 @@ export const verksamhet = {
 /* ===================== BLI MEDLEM ===================== */
 
 export const bliMedlem = {
-  rubrik: "Bli medlem",
+  rubrik: "Varför bli medlem",
   ingress:
     "Medlemskapet ger dig en plats i verksamheten – läxhjälpen, idrotten och allt däremellan. Du behöver ingen tidigare erfarenhet, och du är välkommen att komma och se hur det är innan du bestämmer dig.",
 

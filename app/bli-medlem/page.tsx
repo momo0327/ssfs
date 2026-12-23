@@ -9,13 +9,13 @@ import { Sidtopp } from "@/components/Sidtopp";
 import { Platshallare } from "@/components/Platshallare";
 
 export const metadata: Metadata = {
-  title: "Bli medlem",
+  title: "Varför bli medlem",
   description:
-    "Så blir du medlem i SSFS. Medlemskapet är öppet för alla – barn, ungdomar och vuxna, oavsett bakgrund eller tidigare erfarenhet.",
+    "Vad ett medlemskap i SSFS ger dig: läxhjälp, idrott, lovaktiviteter och en röst på årsmötet. Medlemskapet är öppet för alla, oavsett bakgrund eller tidigare erfarenhet.",
   openGraph: {
-    title: "Bli medlem | SSFS",
+    title: "Varför bli medlem | SSFS",
     description:
-      "Träning varje vecka, ett lag att tillhöra och en röst på årsmötet. Så går det till att bli medlem.",
+      "Stöd i skolan varje vecka, idrott på helgerna och aktiviteter under loven. Det här får du som medlem i SSFS.",
   },
 };
 
