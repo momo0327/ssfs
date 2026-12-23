@@ -10,7 +10,7 @@ export const huvudmeny: NavLank[] = [
   { titel: "Om oss", href: "/om-oss" },
   { titel: "Verksamhet", href: "/verksamhet" },
   { titel: "Nyheter", href: "/nyheter" },
-  { titel: "Varför bli medlem", href: "/bli-medlem" },
+  { titel: "Bli medlem", href: "/bli-medlem" },
 ];
 
 /**
@@ -24,7 +24,7 @@ export const menyHandling: NavLank = { titel: "Bli medlem", href: "/kontakt" };
 
 /** Sekundär knapp bredvid handlingsuppmaningen, samma mål. */
 export const menyHandlingSekundar: NavLank = {
-  titel: "Kontakt",
+  titel: "Kontakta oss",
   href: "/kontakt",
 };
 
@@ -32,7 +32,7 @@ export const sidfotGenvagar: NavLank[] = [
   { titel: "Om oss", href: "/om-oss" },
   { titel: "Verksamhet", href: "/verksamhet" },
   { titel: "Nyheter", href: "/nyheter" },
-  { titel: "Varför bli medlem", href: "/bli-medlem" },
+  { titel: "Bli medlem", href: "/bli-medlem" },
   { titel: "Kontakta oss", href: "/kontakt" },
   { titel: "Integritetspolicy", href: "/integritetspolicy" },
 ];

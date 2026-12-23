@@ -132,17 +132,17 @@ export function Sidhuvud() {
 
           <div className="flex items-center gap-2">
             <Link
-              href={menyHandling.href}
-              className="knapp knapp-primar hidden !px-5 !py-2.5 lg:inline-flex"
-            >
-              {menyHandling.titel}
-            </Link>
-
-            <Link
               href={menyHandlingSekundar.href}
               className="knapp knapp-sekundar hidden !px-5 !py-2.5 lg:inline-flex"
             >
               {menyHandlingSekundar.titel}
+            </Link>
+
+            <Link
+              href={menyHandling.href}
+              className="knapp knapp-primar hidden !px-5 !py-2.5 lg:inline-flex"
+            >
+              {menyHandling.titel}
             </Link>
 
             <button
@@ -203,14 +203,14 @@ export function Sidhuvud() {
           </ul>
 
           <div className="mt-7 flex flex-col gap-3">
-            <Link href={menyHandling.href} className="knapp knapp-primar w-full">
-              {menyHandling.titel}
-            </Link>
             <Link
               href={menyHandlingSekundar.href}
               className="knapp knapp-kontur-ljus w-full"
             >
               {menyHandlingSekundar.titel}
+            </Link>
+            <Link href={menyHandling.href} className="knapp knapp-primar w-full">
+              {menyHandling.titel}
             </Link>
           </div>
         </nav>

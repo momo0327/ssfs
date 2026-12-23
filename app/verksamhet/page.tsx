@@ -144,7 +144,7 @@ export default function VerksamhetSida() {
               Bli medlem
             </Link>
             <Link href="/bli-medlem" className="knapp knapp-kontur-ljus">
-              Varför bli medlem
+              Om medlemskapet
             </Link>
           </div>
         </div>
