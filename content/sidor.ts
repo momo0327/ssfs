@@ -48,9 +48,9 @@ export const start = {
       "Läxhjälpen är verksamhetens ryggrad. Under helgerna är det idrott och fysisk aktivitet.",
     punkter: [
       {
-        nar: "Måndag, tisdag och onsdag",
-        vad: "Läxhjälp",
-        text: "Stöd med skolarbetet i en lugn studiemiljö, med vuxna som hjälper till.",
+        nar: "Måndag och onsdag, 17–19",
+        vad: "Läxhjälp på Lilla Gårdstensskolan",
+        text: "Stöd med skolarbetet i en lugn studiemiljö, med vuxna som hjälper till. Läxhjälpen drivs tillsammans med Röda Korsets Ungdomsförbund.",
       },
       {
         nar: "Helger",
@@ -214,11 +214,12 @@ export const verksamhet = {
       id: "laxhjalp",
       etikett: "Läxhjälp",
       rubrik: "Läxhjälp och utbildning",
-      text: "Vi erbjuder läxhjälp måndagar, tisdagar och onsdagar för att stödja barn och ungdomar i deras skolgång. Genom vägledning, motivation och en trygg studiemiljö arbetar vi för att stärka elevernas självförtroende, studieresultat och framtidstro.",
+      text: "Vi erbjuder läxhjälp för att stödja barn och ungdomar i deras skolgång. Genom vägledning, motivation och en trygg studiemiljö arbetar vi för att stärka elevernas självförtroende, studieresultat och framtidstro. Läxhjälpen drivs i samarbete med Röda Korsets Ungdomsförbund.",
       punkter: [
-        "Läxhjälp måndag, tisdag och onsdag",
+        "Lilla Gårdstensskolan, måndag och onsdag 17–19",
         "Vuxna som hjälper till med skolarbetet",
         "En lugn studiemiljö där det går att koncentrera sig",
+        "I samarbete med Röda Korsets Ungdomsförbund",
       ],
       bild: "laxhjalp" as const,
     },
@@ -226,12 +227,22 @@ export const verksamhet = {
       id: "idrott",
       etikett: "Idrott och hälsa",
       rubrik: "Idrott och hälsa",
-      text: "Under helgerna arrangerar vi fotboll, inomhusfotboll och andra fysiska aktiviteter. Genom idrotten främjar vi fysisk och psykisk hälsa, samarbete, ansvarstagande, disciplin och respekt för andra.",
+      text: "Under helgerna arrangerar vi fotboll, inomhusfotboll och andra fysiska aktiviteter i fem olika idrottshallar. Genom idrotten främjar vi fysisk och psykisk hälsa, samarbete, ansvarstagande, disciplin och respekt för andra.",
       punkter: [
         "Fotboll och inomhusfotboll under helgerna",
         "Andra fysiska aktiviteter året runt",
         "Samarbete, disciplin och respekt för andra",
       ],
+      platser: {
+        rubrik: "Här håller vi till",
+        lista: [
+          "Lärjehallen",
+          "Rannebergshallen",
+          "Vettleskolans sporthall",
+          "Lilla Gårdstensskolans gymnastiksal",
+          "Lövgärdet, i samarbete med SISU",
+        ],
+      },
       bild: "traning" as const,
     },
     {

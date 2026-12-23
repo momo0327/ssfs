@@ -86,6 +86,24 @@ export default function VerksamhetSida() {
                     </li>
                   ))}
                 </ul>
+
+                {"platser" in o && o.platser ? (
+                  <div className="mt-8 border-t border-[#D7DCE4] pt-6">
+                    <p className="t-liten font-semibold text-[#515C6E]">
+                      {o.platser.rubrik}
+                    </p>
+                    <ul className="mt-3 flex flex-wrap gap-x-2.5 gap-y-2">
+                      {o.platser.lista.map((plats) => (
+                        <li
+                          key={plats}
+                          className="rounded-xs border border-[#D7DCE4] bg-white px-3 py-1.5 text-[0.86rem] text-[#2E3A4D]"
+                        >
+                          {plats}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                ) : null}
               </div>
 
               <div
