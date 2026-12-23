@@ -116,20 +116,30 @@ export default function OmOssSida() {
           <div className="lg:col-span-6 lg:col-start-7">
             <ul className="divide-y divide-[#D7DCE4] border-y border-[#D7DCE4]">
               {omOss.styrelse.poster.map((p) => (
-                <li
-                  key={p.roll}
-                  className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 py-4"
-                >
-                  <span className="t-bred text-[1.02rem] font-bold tracking-[-0.02em]">
-                    {p.roll}
-                  </span>
-                  <span className="t-liten text-[#8A6212]">{p.namn}</span>
+                <li key={p.roll} className="py-5">
+                  <p className="t-liten text-[#515C6E]">{p.roll}</p>
+                  <p className="t-bred mt-1 text-[1.05rem] font-bold tracking-[-0.02em]">
+                    {p.namn}
+                  </p>
+                  <p className="mt-2 flex flex-wrap items-center gap-x-5 gap-y-1">
+                    <a href={`mailto:${p.epost}`} className="lank t-liten">
+                      {p.epost}
+                    </a>
+                    {"telefon" in p && p.telefon ? (
+                      <a
+                        href={`tel:${p.telefon.replace(/\s/g, "")}`}
+                        className="lank t-liten"
+                      >
+                        {p.telefon}
+                      </a>
+                    ) : null}
+                  </p>
                 </li>
               ))}
             </ul>
-            <div className="mt-7">
-              <PlatshallarNotis>{omOss.styrelse.notis}</PlatshallarNotis>
-            </div>
+            <p className="t-liten matt mt-7 text-[#515C6E]">
+              {omOss.styrelse.notis}
+            </p>
           </div>
         </div>
       </Sektion>

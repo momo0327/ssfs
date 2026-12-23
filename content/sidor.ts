@@ -110,11 +110,12 @@ export const omOss = {
     etikett: "Vilka vi är",
     rubrik: "En förening som ser hela barnet",
     stycken: [
+      "Svensk Somaliska Fotbollsällskapet bildades 2014 och är en ideell förening i Nordost i Göteborg.",
       "Vi arbetar för att skapa en trygg, inkluderande och meningsfull fritid där varje individ får möjlighet att utvecklas, känna gemenskap och växa utifrån sina egna förutsättningar.",
       "Även om fotbollen är en viktig del av vår identitet sträcker sig vårt engagemang långt utanför fotbollsplanen. Genom att kombinera utbildning, idrott, sociala aktiviteter och förebyggande ungdomsarbete vill vi bidra till en positiv och hållbar samhällsutveckling.",
     ],
     notis:
-      "Föreningens bildandeår och historik fylls i av styrelsen innan publicering.",
+      "Berättelsen om hur föreningen startade fylls i av styrelsen.",
   },
 
   syfte: {
@@ -171,15 +172,20 @@ export const omOss = {
     rubrik: "Föreningens styrelse",
     ingress:
       "Styrelsen väljs av medlemmarna på årsmötet och ansvarar för föreningens verksamhet och ekonomi.",
-    /* PLATSHÅLLARE: namn och roller fylls i av styrelsen. */
     notis:
-      "Styrelsens sammansättning publiceras här när uppgifterna är bekräftade. Kontakta föreningen för frågor om styrelsen eller årsmötet.",
+      "Har du frågor om styrelsen eller årsmötet är du välkommen att höra av dig.",
     poster: [
-      { roll: "Ordförande", namn: "Namn efterfrågas" },
-      { roll: "Vice ordförande", namn: "Namn efterfrågas" },
-      { roll: "Kassör", namn: "Namn efterfrågas" },
-      { roll: "Sekreterare", namn: "Namn efterfrågas" },
-      { roll: "Ledamot", namn: "Namn efterfrågas" },
+      {
+        roll: "Ordförande",
+        namn: "Mohamed Farah",
+        epost: "mfmsam@hotmail.com",
+        telefon: "076-082 83 89",
+      },
+      {
+        roll: "Sekreterare",
+        namn: "Sumeja Bile",
+        epost: "sumejabile@gmail.com",
+      },
     ],
   },
 

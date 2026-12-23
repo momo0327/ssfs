@@ -20,31 +20,31 @@ export const forening = {
   /** Området där verksamheten bedrivs. */
   omrade: "Nordost",
 
-  epost: "info@ssfs.se",
-  epostPlatshallare: true,
+  epost: "mfmsam@hotmail.com",
+  epostPlatshallare: false,
 
-  telefon: "070-000 00 00",
-  telefonPlatshallare: true,
+  telefon: "076-082 83 89",
+  telefonPlatshallare: false,
 
   adress: {
-    gata: "Föreningsgatan 1",
-    postnummer: "424 00",
-    ort: "Göteborg",
+    gata: "Muskotgatan 37",
+    postnummer: "424 41",
+    ort: "Angered",
     kommun: "Göteborgs stad",
-    platshallare: true,
+    platshallare: false,
   },
 
-  organisationsnummer: "000000-0000",
-  organisationsnummerPlatshallare: true,
+  organisationsnummer: "802488-8045",
+  organisationsnummerPlatshallare: false,
 
-  bankgiro: "000-0000",
-  bankgiroPlatshallare: true,
+  bankgiro: "554-7815",
+  bankgiroPlatshallare: false,
 
-  swish: "123 000 00 00",
-  swishPlatshallare: true,
+  swish: "123 326 03 95",
+  swishPlatshallare: false,
 
-  grundatAr: "",          // Fyll i när uppgiften är bekräftad, t.ex. "2014"
-  grundatArPlatshallare: true,
+  grundatAr: "2014",
+  grundatArPlatshallare: false,
 
   sociala: [
     { namn: "Facebook", url: "https://facebook.com/", platshallare: true },
