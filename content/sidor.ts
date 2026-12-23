@@ -283,7 +283,7 @@ export const bliMedlem = {
     lista: [
       {
         titel: "Stöd i skolan varje vecka",
-        text: "Läxhjälp tre dagar i veckan, med vuxna som hjälper till och följer hur det går.",
+        text: "Läxhjälp två kvällar i veckan, med vuxna som hjälper till och följer hur det går.",
       },
       {
         titel: "Idrott och aktiviteter",

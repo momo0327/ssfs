@@ -40,13 +40,13 @@ export type Nyhet = {
 export const nyheter: Nyhet[] = [
   {
     slug: "laxhjalpen-igang",
-    titel: "Läxhjälpen är igång tre dagar i veckan",
+    titel: "Läxhjälpen är igång på Lilla Gårdstensskolan",
     datum: "2026-12-15",
     ingress:
-      "Måndagar, tisdagar och onsdagar finns vi på plats för alla som behöver stöd med skolarbetet. Du behöver inte anmäla dig i förväg.",
+      "Måndagar och onsdagar 17–19 finns vi på plats på Lilla Gårdstensskolan för alla som behöver stöd med skolarbetet. Du behöver inte anmäla dig i förväg.",
     bild: "laxhjalp",
     kategori: "Verksamhet",
-    text: `Läxhjälpen rullar på som vanligt måndagar, tisdagar och onsdagar. Alla barn och ungdomar är välkomna, oavsett vilken skola man går i eller vilket ämne det handlar om.
+    text: `Läxhjälpen håller till på Lilla Gårdstensskolan måndagar och onsdagar klockan 17–19, i samarbete med Röda Korsets Ungdomsförbund. Alla barn och ungdomar är välkomna, oavsett vilken skola man går i eller vilket ämne det handlar om.
 
 ## Du behöver inte anmäla dig
 
@@ -56,7 +56,7 @@ Kom förbi med det du jobbar med just nu. Har du ingen särskild läxa går det 
 
 Våra ledare hjälper till med skolarbetet i de flesta ämnen. Lika viktigt är den lugna studiemiljön och att det finns vuxna i rummet som bryr sig om hur det går.
 
-Hör av dig till föreningen om du vill veta tider och plats.`,
+Hör av dig till föreningen om du har frågor.`,
   },
   {
     slug: "lovaktiviteter-planeras",
