@@ -59,7 +59,7 @@ export const forening = {
  * så behöver inget i koden röras.
  */
 export const webbplats = {
-  url: (process.env.NEXT_PUBLIC_SITE_URL ?? "https://ssfs-six.vercel.app")
+  url: (process.env.NEXT_PUBLIC_SITE_URL ?? "https://svensksomaliskfs.se")
     .replace(/\/+$/, ""),
   sprak: "sv-SE",
 };

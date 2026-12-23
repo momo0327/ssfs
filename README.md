@@ -123,7 +123,7 @@ innan den bekräftar något för besökaren.
 RESEND_API_KEY="re_...."
 KONTAKT_MOTTAGARE="styrelsen@ssfs.se"
 KONTAKT_AVSANDARE="webbformular@ssfs.se"
-NEXT_PUBLIC_SITE_URL="https://ssfs-six.vercel.app"
+NEXT_PUBLIC_SITE_URL="https://svensksomaliskfs.se"
 ```
 
 `KONTAKT_AVSANDARE` måste tillhöra en domän som är verifierad i Resend,
