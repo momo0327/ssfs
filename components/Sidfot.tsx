@@ -15,7 +15,7 @@ export function Sidfot() {
         <div className="grid gap-10 md:grid-cols-12 md:gap-8">
           {/* Identitet */}
           <div className="md:col-span-5 lg:col-span-4">
-            <Logotyp className="h-12" />
+            <Logotyp className="h-12 md:h-24" />
             <p className="mt-5 t-bred text-[1.15rem] font-bold leading-tight tracking-[-0.03em] text-[#F7F7F4]">
               {forening.namn}
             </p>

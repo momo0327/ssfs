@@ -273,9 +273,9 @@ export const verksamhet = {
 /* ===================== BLI MEDLEM ===================== */
 
 export const bliMedlem = {
-  rubrik: "Bli medlem",
+  rubrik: "Varför bli medlem?",
   ingress:
-    "Som medlem får du en plats i verksamheten – läxhjälpen, idrotten och allt däremellan. Du behöver ingen tidigare erfarenhet, och du är välkommen att komma och se hur det är innan du bestämmer dig.",
+    "Medlemskapet ger dig en plats i verksamheten – läxhjälpen, idrotten och allt däremellan. Du behöver ingen tidigare erfarenhet, och du är välkommen att komma och se hur det är innan du bestämmer dig.",
 
   varfor: {
     etikett: "Varför bli medlem",
@@ -353,6 +353,15 @@ export const kontakt = {
   rubrik: "Kontakta oss",
   ingress:
     "Har du en fråga om läxhjälpen, aktiviteterna, medlemskap eller samarbete? Skriv till oss så svarar vi så snart vi kan. Föreningen drivs ideellt, så svaret kan dröja någon dag.",
+
+  /* Sidan är densamma oavsett vilken knapp besökaren klickat på, men
+     rubriken följer knappen: den som klickat "Bli medlem" möts av
+     "Bli medlem", inte av en allmän kontaktrubrik. */
+  somMedlem: {
+    rubrik: "Bli medlem",
+    ingress:
+      "Vill du bli medlem? Skriv till oss via formuläret nedan så hör vi av oss med nästa steg. Berätta gärna vem anmälan gäller och vilken del av verksamheten du är intresserad av.",
+  },
   formularRubrik: "Skicka ett meddelande",
   uppgifterRubrik: "Föreningens uppgifter",
 };

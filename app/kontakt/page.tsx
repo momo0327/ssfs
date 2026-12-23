@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import type { Metadata } from "next";
 import { Mail, Phone, MapPin, Building2 } from "lucide-react";
 import { kontakt } from "@/content/sidor";
@@ -18,12 +19,38 @@ export const metadata: Metadata = {
   },
 };
 
-export default function KontaktSida() {
+/**
+ * Sidtoppen följer knappen besökaren klickade på. "Bli medlem" leder hit
+ * med ?amne=medlem och får då en rubrik som motsvarar knappen, medan
+ * "Kontakta oss" ger den vanliga kontaktrubriken. Själva sidan och
+ * formuläret är detsamma i båda fallen.
+ */
+async function Toppen({
+  sokparametrar,
+}: {
+  sokparametrar: Promise<{ [nyckel: string]: string | string[] | undefined }>;
+}) {
+  const { amne } = await sokparametrar;
+  const somMedlem = amne === "medlem";
+  const text = somMedlem ? kontakt.somMedlem : kontakt;
+
+  return <Sidtopp rubrik={text.rubrik} ingress={text.ingress} />;
+}
+
+export default function KontaktSida({
+  searchParams,
+}: {
+  searchParams: Promise<{ [nyckel: string]: string | string[] | undefined }>;
+}) {
   const a = forening.adress;
 
   return (
     <>
-      <Sidtopp rubrik={kontakt.rubrik} ingress={kontakt.ingress} />
+      <Suspense
+        fallback={<Sidtopp rubrik={kontakt.rubrik} ingress={kontakt.ingress} />}
+      >
+        <Toppen sokparametrar={searchParams} />
+      </Suspense>
 
       <Sektion>
         <div className="ram grid gap-14 lg:grid-cols-12 lg:gap-16">

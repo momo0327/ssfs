@@ -21,9 +21,14 @@ export function Nyhetskort({
 
   return (
     <article className={cx("group", bred && "md:grid md:grid-cols-2 md:gap-8")}>
+      {/* Bilden leder till samma artikel som rubriken intill. Den döljs för
+          skärmläsare och tangentbord så att artikeln inte läses upp två
+          gånger – rubriklänken nedan är den som räknas. */}
       <Link
         href={`/nyheter/${nyhet.slug}`}
         className="block focus-visible:outline-offset-4"
+        aria-hidden="true"
+        tabIndex={-1}
       >
         <Foto
           bild={bilder[nyhet.bild]}

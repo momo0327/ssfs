@@ -140,11 +140,11 @@ export default function VerksamhetSida() {
             </p>
           </div>
           <div className="flex flex-col gap-3 sm:flex-row">
-            <Link href="/kontakt" className="knapp knapp-primar">
+            <Link href="/kontakt?amne=medlem" className="knapp knapp-primar">
               Bli medlem
             </Link>
             <Link href="/bli-medlem" className="knapp knapp-kontur-ljus">
-              Om medlemskapet
+              Varför bli medlem
             </Link>
           </div>
         </div>

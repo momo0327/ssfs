@@ -9,11 +9,11 @@ import { Sidtopp } from "@/components/Sidtopp";
 import { Platshallare } from "@/components/Platshallare";
 
 export const metadata: Metadata = {
-  title: "Bli medlem",
+  title: "Varför bli medlem",
   description:
     "Vad ett medlemskap i SSFS ger dig: läxhjälp, idrott, lovaktiviteter och en röst på årsmötet. Medlemskapet är öppet för alla, oavsett bakgrund eller tidigare erfarenhet.",
   openGraph: {
-    title: "Bli medlem | SSFS",
+    title: "Varför bli medlem | SSFS",
     description:
       "Stöd i skolan varje vecka, idrott på helgerna och aktiviteter under loven. Det här får du som medlem i SSFS.",
   },
