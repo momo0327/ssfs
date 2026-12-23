@@ -6,7 +6,7 @@ import { forening } from "@/content/forening";
 import { Foto } from "@/components/Foto";
 import { Sektion, Oppning } from "@/components/Sektion";
 import { Sidtopp } from "@/components/Sidtopp";
-import { PlatshallarNotis, Platshallare } from "@/components/Platshallare";
+import { Platshallare } from "@/components/Platshallare";
 
 export const metadata: Metadata = {
   title: "Bli medlem",
@@ -117,7 +117,18 @@ export default function BliMedlemSida() {
           </div>
 
           <div className="lg:col-span-6 lg:col-start-7">
-            <PlatshallarNotis>{bliMedlem.avgift.notis}</PlatshallarNotis>
+            <p className="flex items-baseline gap-2.5">
+              <span className="t-bred text-[2.6rem] font-extrabold leading-none tracking-[-0.035em] md:text-[3.1rem]">
+                {bliMedlem.avgift.belopp}
+              </span>
+              <span className="t-brod text-[#515C6E]">
+                {bliMedlem.avgift.period}
+              </span>
+            </p>
+
+            <p className="t-brod matt mt-5 text-[#515C6E]">
+              {bliMedlem.avgift.tillagg}
+            </p>
 
             <p className="t-brod matt mt-7 border-l-[3px] border-[#1178BE] pl-4 text-[#2E3A4D]">
               {bliMedlem.avgift.stod}

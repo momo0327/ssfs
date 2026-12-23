@@ -46,10 +46,9 @@ export const forening = {
   grundatAr: "2014",
   grundatArPlatshallare: false,
 
-  sociala: [
-    { namn: "Facebook", url: "https://facebook.com/", platshallare: true },
-    { namn: "Instagram", url: "https://instagram.com/", platshallare: true },
-  ],
+  /** Tom tills föreningen har konton att länka till. Sidfoten döljer
+   *  avsnittet automatiskt när listan är tom. */
+  sociala: [] as { namn: string; url: string; platshallare?: boolean }[],
 } as const;
 
 /**

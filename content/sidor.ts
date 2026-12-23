@@ -323,9 +323,10 @@ export const bliMedlem = {
   avgift: {
     etikett: "Medlemsavgift",
     rubrik: "Avgifter",
-    /* PLATSHÅLLARE: faktiska avgifter fastställs av årsmötet. */
-    notis:
-      "Medlemsavgiften för kommande år fastställs av årsmötet och publiceras här så snart beslutet är fattat. Kontakta föreningen för aktuella uppgifter.",
+    belopp: "500 kr",
+    period: "per år",
+    tillagg:
+      "Utöver medlemsavgiften kan andra kostnader tillkomma, till exempel träningsavgifter och avgifter för att delta i cuper och andra arrangemang.",
     stod:
       "Ingen ska behöva avstå av ekonomiska skäl. Hör av er till styrelsen om avgiften är ett hinder, så hittar vi en lösning tillsammans.",
   },
