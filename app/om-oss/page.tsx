@@ -4,7 +4,6 @@ import { bilder } from "@/content/bilder";
 import { Foto } from "@/components/Foto";
 import { Sektion, Oppning } from "@/components/Sektion";
 import { Sidtopp } from "@/components/Sidtopp";
-import { PlatshallarNotis } from "@/components/Platshallare";
 
 export const metadata: Metadata = {
   title: "Om oss",
@@ -44,9 +43,6 @@ export default function OmOssSida() {
                   {s}
                 </p>
               ))}
-            </div>
-            <div className="matt mt-7">
-              <PlatshallarNotis>{omOss.historia.notis}</PlatshallarNotis>
             </div>
           </div>
         </div>

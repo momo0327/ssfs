@@ -114,8 +114,6 @@ export const omOss = {
       "Vi arbetar för att skapa en trygg, inkluderande och meningsfull fritid där varje individ får möjlighet att utvecklas, känna gemenskap och växa utifrån sina egna förutsättningar.",
       "Även om fotbollen är en viktig del av vår identitet sträcker sig vårt engagemang långt utanför fotbollsplanen. Genom att kombinera utbildning, idrott, sociala aktiviteter och förebyggande ungdomsarbete vill vi bidra till en positiv och hållbar samhällsutveckling.",
     ],
-    notis:
-      "Berättelsen om hur föreningen startade fylls i av styrelsen.",
   },
 
   syfte: {
