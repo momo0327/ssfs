@@ -56,8 +56,6 @@ export function Hjaltebildspel({
       className="pa-morkt relative isolate"
       aria-roledescription="bildspel"
       aria-label="Föreningens verksamhet"
-      onMouseEnter={() => setPausad(true)}
-      onMouseLeave={() => setPausad(false)}
       onFocusCapture={() => setPausad(true)}
       onBlurCapture={() => setPausad(false)}
     >
@@ -77,7 +75,14 @@ export function Hjaltebildspel({
       ))}
 
       <div className="ram flex min-h-[clamp(32rem,84svh,46rem)] flex-col justify-end pb-16 pt-28 md:pb-24 md:pt-36">
-        <div className="intro max-w-[52rem]">
+        {/* Pausen gäller bara texten och knapparna. Bilden fyller hela
+            sektionen, så en paus vid hovring där skulle i praktiken
+            stoppa bildspelet så fort muspekaren låg stilla på sidan. */}
+        <div
+          className="intro max-w-[52rem]"
+          onMouseEnter={() => setPausad(true)}
+          onMouseLeave={() => setPausad(false)}
+        >
           {/* Nyckeln byter ut noden vid varje bildbyte, så att rubriken
               tonas in på nytt i stället för att bara ersättas. */}
           <h1
