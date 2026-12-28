@@ -64,7 +64,7 @@ Hör av dig till föreningen om du har frågor.`,
     datum: "2026-12-08",
     ingress:
       "Under skolloven arrangerar föreningen aktiviteter, läger och utflykter. Nu planerar vi programmet för nästa lov.",
-    bild: "utflykt",
+    bild: "gympasal",
     kategori: "Evenemang",
     text: `När skolan är stängd blir dagarna lätt långa. Därför arrangerar föreningen aktiviteter under loven – allt från idrott och utflykter till läger.
 

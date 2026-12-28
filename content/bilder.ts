@@ -265,10 +265,10 @@ export const bilder = {
   ),
 
   /** Utflykt: gruppen på Kolmårdens djurpark. */
-  utflykt: valj(
+  gympasal: valj(
     {
-    src: "/img/utflykt-kolmarden.jpg",
-    alt: "En stor grupp ungdomar står uppställda vid entrén till Kolmårdens djurpark under en sommarutflykt.",
+    src: "/img/lovaktivitet-gympasal.jpg",
+    alt: "En grupp barn och två ledare sitter tillsammans på en bänk framför ribbstolarna i en gymnastiksal och ler mot kameran.",
     fokus: "50% 45%",
     },
     {

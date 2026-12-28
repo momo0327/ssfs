@@ -253,7 +253,7 @@ export const verksamhet = {
         "Läger och utflykter till nya miljöer",
         "Nya vänskapsrelationer och positiva upplevelser",
       ],
-      bild: "utflykt" as const,
+      bild: "gympasal" as const,
     },
     {
       id: "gemenskap",
