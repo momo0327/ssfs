@@ -7,6 +7,7 @@ import { nyheterSorterade } from "@/content/nyheter";
 import { Foto } from "@/components/Foto";
 import { Sektion, Oppning } from "@/components/Sektion";
 import { Nyhetskort } from "@/components/Nyhetskort";
+import { Hjaltebildspel } from "@/components/Hjaltebildspel";
 
 export default function Startsida() {
   const [ledande, ...ovriga] = nyheterSorterade.slice(0, 3);
@@ -14,39 +15,24 @@ export default function Startsida() {
   return (
     <>
       {/* ============ HERO ============ */}
-      <section className="pa-morkt relative isolate">
-        <Foto
-          bild={bilder.hero}
-          priority
-          overlay
-          sizes="100vw"
-          className="absolute inset-0 -z-10"
-        />
+      {/* Rubriken byts med bilden; ingressen och knapparna står still. */}
+      <Hjaltebildspel slides={start.hero.bildspel}>
+        <p className="matt-bred mt-7 text-[1.08rem] leading-relaxed text-[#D3DBE6] md:text-[1.2rem]">
+          {start.hero.ingress}
+        </p>
 
-        <div className="ram flex min-h-[clamp(32rem,84svh,46rem)] flex-col justify-end pb-16 pt-28 md:pb-24 md:pt-36">
-          <div className="intro max-w-[52rem]">
-            <h1 className="t-hero whitespace-pre-line text-[#F7F7F4]">
-              {start.hero.rubrik}
-            </h1>
-
-            <p className="matt-bred mt-7 text-[1.08rem] leading-relaxed text-[#D3DBE6] md:text-[1.2rem]">
-              {start.hero.ingress}
-            </p>
-
-            <div className="mt-9 flex flex-col gap-3 sm:flex-row">
-              <Link href={start.hero.primarKnapp.href} className="knapp knapp-primar">
-                {start.hero.primarKnapp.titel}
-              </Link>
-              <Link
-                href={start.hero.sekundarKnapp.href}
-                className="knapp knapp-kontur-ljus"
-              >
-                {start.hero.sekundarKnapp.titel}
-              </Link>
-            </div>
-          </div>
+        <div className="mt-9 flex flex-col gap-3 sm:flex-row">
+          <Link href={start.hero.primarKnapp.href} className="knapp knapp-primar">
+            {start.hero.primarKnapp.titel}
+          </Link>
+          <Link
+            href={start.hero.sekundarKnapp.href}
+            className="knapp knapp-kontur-ljus"
+          >
+            {start.hero.sekundarKnapp.titel}
+          </Link>
         </div>
-      </section>
+      </Hjaltebildspel>
 
       {/* ============ INTRODUKTION ============ */}
       <Sektion>

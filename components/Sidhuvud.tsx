@@ -178,7 +178,17 @@ export function Sidhuvud() {
         hidden={!oppen}
         className="pa-morkt fixed left-0 right-0 top-[4.5rem] bottom-0 z-50 overflow-y-auto overscroll-contain lg:hidden"
       >
-        <nav aria-label="Huvudmeny, mobil" className="ram py-6">
+        {/* Stäng menyn när någon länk i den klickas. Sidbytet räcker inte:
+            "Bli medlem" och "Kontakta oss" leder båda till /kontakt och
+            skiljs bara åt av frågetecknet, så sökvägen ändras inte och
+            menyn skulle annars bli stående öppen. */}
+        <nav
+          aria-label="Huvudmeny, mobil"
+          className="ram py-6"
+          onClick={(e) => {
+            if ((e.target as HTMLElement).closest("a")) setOppen(false);
+          }}
+        >
           <ul className="divide-y divide-[#263C5C] border-y border-[#263C5C]">
             {huvudmeny.map((l) => (
               <li key={l.href}>

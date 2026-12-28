@@ -48,7 +48,7 @@ export function Foto({
       {overlay && (
         <div
           aria-hidden="true"
-          className="absolute inset-0 bg-[linear-gradient(to_top,rgba(13,27,51,.95)_0%,rgba(13,27,51,.74)_38%,rgba(13,27,51,.48)_100%),linear-gradient(to_right,rgba(13,27,51,.80)_0%,rgba(13,27,51,.34)_62%,rgba(13,27,51,.12)_100%)]"
+          className="absolute inset-0 bg-[linear-gradient(to_top,rgba(13,27,51,.88)_0%,rgba(13,27,51,.58)_38%,rgba(13,27,51,.26)_100%),linear-gradient(to_right,rgba(13,27,51,.70)_0%,rgba(13,27,51,.20)_62%,rgba(13,27,51,0)_100%)]"
         />
       )}
 

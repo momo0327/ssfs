@@ -16,10 +16,27 @@
 export const start = {
   hero: {
     rubrik: "Mer än en\nfotbollsförening.",
+
+    /* Bildspelet på startsidan. Ingressen står still – bara rubriken och
+       bilden byts, så att besökaren hinner läsa vad föreningen är. */
+    bildspel: [
+      {
+        bild: "hero" as const,
+        rubrik: "Läxhjälp som\nger resultat.",
+      },
+      {
+        bild: "fotbollLaget" as const,
+        rubrik: "Mer än en\nfotbollsförening.",
+      },
+      {
+        bild: "gympasal" as const,
+        rubrik: "Aktiviteter\nhela året.",
+      },
+    ],
     ingress:
       "Svensk Somaliska Fotbollsällskapet är en ideell förening i Nordost. Vi erbjuder läxhjälp, idrott och lovaktiviteter för barn och ungdomar – en mötesplats för gemenskap, utveckling och framtidstro.",
-    primarKnapp: { titel: "Vår verksamhet", href: "/verksamhet" },
-    sekundarKnapp: { titel: "Läs mer om oss", href: "/om-oss" },
+    primarKnapp: { titel: "Bli medlem", href: "/kontakt?amne=medlem" },
+    sekundarKnapp: { titel: "Vår verksamhet", href: "/verksamhet" },
   },
 
   introduktion: {
