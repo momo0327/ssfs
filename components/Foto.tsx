@@ -25,8 +25,6 @@ export function Foto({
   /** Lägg en mörk toning över bilden så att text ovanpå blir läsbar. */
   overlay?: boolean;
 }) {
-  const extern = bild.src.startsWith("http");
-
   return (
     <figure
       className={cx(
@@ -54,7 +52,10 @@ export function Foto({
         />
       )}
 
-      {kredit && extern && bild.foto && (
+      {/* Krediten följer bildens uppgifter, inte var filen ligger: även
+          en bild vi sparat lokalt kan vara någon annans och måste då
+          visa fotobyline. */}
+      {kredit && bild.foto && (
         <figcaption className="pointer-events-none absolute bottom-0 right-0 z-10 bg-[#0D1B33]/72 px-2 py-1 text-[0.63rem] font-medium leading-none text-[#A8B6CC]">
           {bild.foto.av
             ? `Foto: ${bild.foto.av} / ${bild.foto.kalla}`

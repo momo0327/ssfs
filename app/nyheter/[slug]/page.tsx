@@ -131,6 +131,21 @@ export default async function NyhetsArtikel({ params }: Props) {
           <div className="ram">
             <div className="matt-bred">
               <Artikeltext text={nyhet.text} />
+
+              {/* Hänvisning till den ursprungliga artikeln, när nyheten
+                  bygger på något som publicerats någon annanstans. */}
+              {nyhet.kalla ? (
+                <p className="mt-10 border-t border-[#D7DCE4] pt-6">
+                  <a
+                    href={nyhet.kalla.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="lank t-brod font-semibold"
+                  >
+                    {`Läs hela artikeln hos ${nyhet.kalla.utgivare}`}
+                  </a>
+                </p>
+              ) : null}
             </div>
           </div>
         </Sektion>

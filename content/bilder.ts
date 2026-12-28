@@ -265,6 +265,15 @@ export const bilder = {
   ),
 
   /** Utflykt: gruppen på Kolmårdens djurpark. */
+  /* SVT:s foto från reportaget om läxhjälpen i Gårdsten 2019. Används
+     med SVT:s tillstånd och ska alltid visas med fotobyline "SVT". */
+  svtLaxhjalp: {
+    src: "/img/svt-laxhjalpen-gardsten.jpg",
+    alt: "Fyra gymnasieelever sitter vid ett bord med uppslagna böcker och pennor under läxhjälpen i Gårdsten. Tre av dem ler mot kameran.",
+    foto: { av: "SVT", kalla: "SVT Nyheter Väst" },
+    fokus: "50% 40%",
+  },
+
   gympasal: valj(
     {
     src: "/img/lovaktivitet-gympasal.jpg",

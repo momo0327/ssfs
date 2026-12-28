@@ -28,8 +28,10 @@ export type Nyhet = {
   datum: string;
   ingress: string;
   bild: BildNyckel;
-  kategori: "Föreningsnytt" | "Evenemang" | "Verksamhet";
+  kategori: "Föreningsnytt" | "Evenemang" | "Verksamhet" | "I media";
   text: string;
+  /** Extern artikel som nyheten hänvisar till, när det finns en. */
+  kalla?: { titel: string; utgivare: string; url: string };
 };
 
 /* ⚠️  PLATSHÅLLARE
@@ -38,6 +40,33 @@ export type Nyhet = {
    Ersätt dem med föreningens egna nyheter innan publicering. */
 
 export const nyheter: Nyhet[] = [
+  {
+    slug: "svt-om-laxhjalpen-i-gardsten",
+    titel: "SVT: Så höjde de betygen med läxhjälp i Gårdsten",
+    datum: "2019-01-31",
+    ingress:
+      "SVT Nyheter Väst besökte läxhjälpen i Gårdsten och träffade fyra gymnasieelever som kom in på sina förstahandsval – bland annat tack vare läxhjälpen.",
+    bild: "svtLaxhjalp",
+    kategori: "I media",
+    kalla: {
+      titel: "Så höjde de betygen med läxhjälp i Gårdsten",
+      utgivare: "SVT Nyheter Väst",
+      url: "https://www.svt.se/nyheter/lokalt/vast/sa-hojde-de-betygen-med-laxhjalp-i-gardsten",
+    },
+    text: `SVT Nyheter Väst skrev i januari 2019 om läxhjälpen i Gårdsten. Reportaget beskriver hur svensk-somaliska föreningen i området såg ett behov av läxhjälp och startade verksamheten, som drivs ideellt i samarbete med Röda Korsets Ungdomsförbund.
+
+## Fyra elever berättar
+
+Reportern träffade fyra gymnasieelever som regelbundet besökte läxhjälpen. Alla fyra kom in på sina förstahandsval på gymnasiet – bland annat tack vare läxhjälpen, skriver SVT.
+
+– Jag kommer hit för att få hjälp att göra mina läxor som jag inte kan göra klart hemma, säger en av eleverna i artikeln.
+
+## Varför det behövs
+
+SVT sätter läxhjälpen i ett större sammanhang: över 17 000 elever gick ut grundskolan utan att vara behöriga till gymnasiet, och i Angered var nästan varannan elev obehörig.
+
+Artikeln är från 2019. Läxhjälpen har förändrats sedan dess – i dag håller vi till på Lilla Gårdstensskolan måndagar och onsdagar 17–19.`,
+  },
   {
     slug: "laxhjalpen-igang",
     titel: "Läxhjälpen är igång på Lilla Gårdstensskolan",

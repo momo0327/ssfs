@@ -220,6 +220,25 @@ export const verksamhet = {
         "I samarbete med Röda Korsets Ungdomsförbund",
       ],
       bild: "laxhjalp" as const,
+
+      /* SVT Nyheter Väst besökte läxhjälpen i Gårdsten 2019. Artikeln
+         namnger inte föreningen utan skriver "Svensk-somaliska föreningen
+         i området", och den beskriver tre kvällar i veckan i Mångkulturella
+         finska folkhögskolans lokaler. Formuleringen nedan följer därför
+         artikeln och påstår inte mer än vad SVT skrev. */
+      press: {
+        etikett: "SVT Nyheter Väst",
+        rubrik: "Så höjde de betygen med läxhjälp i Gårdsten",
+        datum: "31 januari 2019",
+        citat:
+          "Svensk-somaliska föreningen i området såg ett behov av läxhjälp.",
+        larm:
+          "Fyra gymnasieelever som ofta besökte läxhjälpen kom in på sina förstahandsval.",
+        text: "SVT Nyheter Väst besökte läxhjälpen i Gårdsten och träffade fyra gymnasieelever som kom in på sina förstahandsval – bland annat tack vare läxhjälpen. Verksamheten drivs ideellt i samarbete med Röda Korsets Ungdomsförbund.",
+        url: "https://www.svt.se/nyheter/lokalt/vast/sa-hojde-de-betygen-med-laxhjalp-i-gardsten",
+        lanktext: "Läs artikeln hos SVT",
+        bild: "svtLaxhjalp" as const,
+      },
     },
     {
       id: "idrott",

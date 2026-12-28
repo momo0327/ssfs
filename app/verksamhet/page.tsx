@@ -62,7 +62,9 @@ export default function VerksamhetSida() {
               i % 4 === 3 && "bg-[#EBEDF1]"
             )}
           >
-            <div className="ram grid items-center gap-10 lg:grid-cols-12 lg:gap-16">
+            {/* items-start: bilden börjar i linje med rubriken i stället för att
+                centreras mot en text vars höjd varierar mellan avsnitten. */}
+            <div className="ram grid items-start gap-10 lg:grid-cols-12 lg:gap-16">
               <div
                 className={cx(
                   "lg:col-span-5",
@@ -103,6 +105,50 @@ export default function VerksamhetSida() {
                       ))}
                     </ul>
                   </div>
+                ) : null}
+
+                {/* Pressomnämnande. Länken går till SVT:s egen artikel i
+                    stället för att återge den här, och bilden hämtas inte
+                    hit eftersom SVT äger den. */}
+                {"press" in o && o.press ? (
+                  <figure className="mt-8 border-l-[3px] border-[#1178BE] bg-white">
+                    {"bild" in o.press && o.press.bild ? (
+                      <Foto
+                        bild={bilder[o.press.bild]}
+                        sizes="(min-width: 1024px) 38vw, 100vw"
+                        className="aspect-[16/9] w-full"
+                      />
+                    ) : null}
+                    <div className="py-7 pl-7 pr-6">
+                    <p className="t-liten font-semibold tracking-[0.03em] text-[#1178BE]">
+                      {o.press.etikett}
+                    </p>
+                    <blockquote className="t-bred mt-2.5 text-[1.45rem] font-extrabold leading-[1.2] tracking-[-0.03em] text-[#10192B] md:text-[1.7rem]">
+                      {o.press.rubrik}
+                    </blockquote>
+                    {"larm" in o.press && o.press.larm ? (
+                      <p className="t-brod matt mt-3.5 text-[1.02rem] font-semibold text-[#10192B]">
+                        {o.press.larm}
+                      </p>
+                    ) : null}
+                    <figcaption className="t-brod matt mt-3 text-[0.95rem] text-[#515C6E]">
+                      {o.press.text}
+                    </figcaption>
+                    <p className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-1">
+                      <a
+                        href={o.press.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="lank t-liten font-semibold"
+                      >
+                        {o.press.lanktext}
+                      </a>
+                      <span className="t-liten text-[#515C6E]">
+                        {o.press.datum}
+                      </span>
+                    </p>
+                    </div>
+                  </figure>
                 ) : null}
               </div>
 
