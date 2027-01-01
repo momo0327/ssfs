@@ -269,7 +269,7 @@ export const bilder = {
   fotbollLaget: {
     src: "/img/fotboll-laget-mal.jpg",
     alt: "Ett ungdomslag i marinblå matchställ står uppställda framför målet på en konstgräsplan tillsammans med sin tränare.",
-    fokus: "50% 42%",
+    fokus: "50% 50%",
   },
 
   /* SVT:s foto från reportaget om läxhjälpen i Gårdsten 2019. Används

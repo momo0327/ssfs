@@ -15,22 +15,20 @@
 
 export const start = {
   hero: {
-    rubrik: "Mer än en\nfotbollsförening.",
-
     /* Bildspelet på startsidan. Ingressen står still – bara rubriken och
        bilden byts, så att besökaren hinner läsa vad föreningen är. */
     bildspel: [
       {
-        bild: "hero" as const,
-        rubrik: "Läxhjälp som\nger resultat.",
-      },
-      {
         bild: "fotbollLaget" as const,
-        rubrik: "Mer än en\nfotbollsförening.",
+        rubrik: "Fotboll, läxhjälp\noch gemenskap.",
       },
       {
         bild: "gympasal" as const,
         rubrik: "Aktiviteter\nhela året.",
+      },
+      {
+        bild: "hero" as const,
+        rubrik: "Läxhjälp som\nger resultat.",
       },
     ],
     ingress:
@@ -53,7 +51,7 @@ export const start = {
     etikett: "Vår verksamhet",
     rubrik: "Det här gör vi",
     ingress:
-      "Verksamheten vilar på fyra delar som hänger ihop: skolarbetet i veckan, idrotten på helgerna, aktiviteterna under loven och den trygga mötesplatsen som binder ihop allt.",
+      "Verksamheten vilar på fyra delar som hänger ihop: fotbollen och idrotten på helgerna, aktiviteterna under loven, den trygga mötesplatsen året runt och stödet i skolarbetet under veckan.",
     lank: { titel: "Se hela verksamheten", href: "/verksamhet" },
   },
 
@@ -62,7 +60,7 @@ export const start = {
     etikett: "Varje vecka",
     rubrik: "Så ser veckan ut",
     ingress:
-      "Läxhjälpen är verksamhetens ryggrad. Under helgerna är det idrott och fysisk aktivitet.",
+      "Under helgerna är det fotboll och idrott. I veckan är läxhjälpen på plats.",
     punkter: [
       {
         nar: "Måndag och onsdag, 17–19",
@@ -219,12 +217,58 @@ export const omOss = {
 export const verksamhet = {
   rubrik: "Vår verksamhet",
   ingress:
-    "Fyra delar som hänger ihop: stöd i skolarbetet, idrott och hälsa, aktiviteter under loven och en trygg mötesplats året runt.",
+    "Fyra delar som hänger ihop: fotboll och idrott, aktiviteter under loven, en trygg mötesplats året runt och stöd i skolarbetet.",
 
   notis:
     "Exakta tider, platser och åldersgrupper bekräftas av föreningen. Hör av dig så berättar vi vad som gäller just nu.",
 
   omraden: [
+    {
+      id: "fotboll",
+      etikett: "Fotboll",
+      rubrik: "Fotboll och idrott",
+      text: "Under helgerna arrangerar vi fotboll, inomhusfotboll och andra fysiska aktiviteter i fem olika idrottshallar. Genom idrotten främjar vi fysisk och psykisk hälsa, samarbete, ansvarstagande, disciplin och respekt för andra.",
+      punkter: [
+        "Fotboll och inomhusfotboll under helgerna",
+        "Andra fysiska aktiviteter året runt",
+        "Samarbete, disciplin och respekt för andra",
+      ],
+      platser: {
+        rubrik: "Här håller vi till",
+        lista: [
+          "Lärjehallen",
+          "Rannebergshallen",
+          "Vettleskolans sporthall",
+          "Lilla Gårdstensskolans gymnastiksal",
+          "Lövgärdet, i samarbete med SISU",
+        ],
+      },
+      bild: "traning" as const,
+    },
+    {
+      id: "aktiviteter",
+      etikett: "Aktiviteter",
+      rubrik: "Lovaktiviteter, läger och utflykter",
+      text: "Under skolloven erbjuder vi varierande och stimulerande aktiviteter, läger och utflykter. Vi vill ge barn och ungdomar möjlighet att upptäcka nya miljöer, utveckla sina intressen, skapa nya vänskapsrelationer och få positiva upplevelser.",
+      punkter: [
+        "Aktiviteter under alla skollov",
+        "Läger och utflykter till nya miljöer",
+        "Nya vänskapsrelationer och positiva upplevelser",
+      ],
+      bild: "gympasal" as const,
+    },
+    {
+      id: "gemenskap",
+      etikett: "Gemenskap",
+      rubrik: "Social gemenskap och förebyggande arbete",
+      text: "Vi arbetar aktivt för att skapa trygga mötesplatser där barn och ungdomar känner sig sedda, hörda och delaktiga. Genom meningsfulla fritidsaktiviteter, positiva förebilder och ett långsiktigt engagemang vill vi förebygga utanförskap, segregation, social isolering och ungdomskriminalitet.",
+      punkter: [
+        "Trygga mötesplatser där alla är välkomna",
+        "Positiva förebilder och vuxna som finns där",
+        "Förebyggande arbete mot utanförskap och kriminalitet",
+      ],
+      bild: "ledare" as const,
+    },
     {
       id: "laxhjalp",
       etikett: "Läxhjälp",
@@ -257,52 +301,6 @@ export const verksamhet = {
         bild: "svtLaxhjalp" as const,
       },
     },
-    {
-      id: "idrott",
-      etikett: "Idrott och hälsa",
-      rubrik: "Idrott och hälsa",
-      text: "Under helgerna arrangerar vi fotboll, inomhusfotboll och andra fysiska aktiviteter i fem olika idrottshallar. Genom idrotten främjar vi fysisk och psykisk hälsa, samarbete, ansvarstagande, disciplin och respekt för andra.",
-      punkter: [
-        "Fotboll och inomhusfotboll under helgerna",
-        "Andra fysiska aktiviteter året runt",
-        "Samarbete, disciplin och respekt för andra",
-      ],
-      platser: {
-        rubrik: "Här håller vi till",
-        lista: [
-          "Lärjehallen",
-          "Rannebergshallen",
-          "Vettleskolans sporthall",
-          "Lilla Gårdstensskolans gymnastiksal",
-          "Lövgärdet, i samarbete med SISU",
-        ],
-      },
-      bild: "traning" as const,
-    },
-    {
-      id: "lovaktiviteter",
-      etikett: "Lov och läger",
-      rubrik: "Lovaktiviteter, läger och utflykter",
-      text: "Under skolloven erbjuder vi varierande och stimulerande aktiviteter, läger och utflykter. Vi vill ge barn och ungdomar möjlighet att upptäcka nya miljöer, utveckla sina intressen, skapa nya vänskapsrelationer och få positiva upplevelser.",
-      punkter: [
-        "Aktiviteter under alla skollov",
-        "Läger och utflykter till nya miljöer",
-        "Nya vänskapsrelationer och positiva upplevelser",
-      ],
-      bild: "gympasal" as const,
-    },
-    {
-      id: "gemenskap",
-      etikett: "Gemenskap",
-      rubrik: "Social gemenskap och förebyggande arbete",
-      text: "Vi arbetar aktivt för att skapa trygga mötesplatser där barn och ungdomar känner sig sedda, hörda och delaktiga. Genom meningsfulla fritidsaktiviteter, positiva förebilder och ett långsiktigt engagemang vill vi förebygga utanförskap, segregation, social isolering och ungdomskriminalitet.",
-      punkter: [
-        "Trygga mötesplatser där alla är välkomna",
-        "Positiva förebilder och vuxna som finns där",
-        "Förebyggande arbete mot utanförskap och kriminalitet",
-      ],
-      bild: "ledare" as const,
-    },
   ],
 };
 
@@ -318,11 +316,7 @@ export const bliMedlem = {
     rubrik: "Vad du får",
     lista: [
       {
-        titel: "Stöd i skolan varje vecka",
-        text: "Läxhjälp två kvällar i veckan, med vuxna som hjälper till och följer hur det går.",
-      },
-      {
-        titel: "Idrott och aktiviteter",
+        titel: "Fotboll och idrott",
         text: "Fotboll, inomhusfotboll och fysiska aktiviteter under helgerna.",
       },
       {
@@ -332,6 +326,10 @@ export const bliMedlem = {
       {
         titel: "Rösträtt på årsmötet",
         text: "Som medlem är du med och bestämmer vart föreningen ska.",
+      },
+      {
+        titel: "Stöd i skolan varje vecka",
+        text: "Läxhjälp två kvällar i veckan, med vuxna som hjälper till och följer hur det går.",
       },
     ],
   },

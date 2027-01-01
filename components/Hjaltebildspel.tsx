@@ -74,7 +74,7 @@ export function Hjaltebildspel({
         />
       ))}
 
-      <div className="ram flex min-h-[clamp(32rem,84svh,46rem)] flex-col justify-end pb-16 pt-28 md:pb-24 md:pt-36">
+      <div className="ram flex min-h-[clamp(32rem,88svh,54rem)] flex-col justify-end pb-16 pt-28 md:pb-24 md:pt-36">
         {/* Pausen gäller bara texten och knapparna. Bilden fyller hela
             sektionen, så en paus vid hovring där skulle i praktiken
             stoppa bildspelet så fort muspekaren låg stilla på sidan. */}

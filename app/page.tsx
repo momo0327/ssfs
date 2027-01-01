@@ -118,7 +118,7 @@ export default function Startsida() {
                   ingress={start.verksamhetTeaser.ingress}
                 />
                 <Foto
-                  bild={bilder.lokalen}
+                  bild={bilder.ledare}
                   sizes="(min-width: 1024px) 38vw, 100vw"
                   className="mt-10 hidden aspect-[5/4] w-full lg:block"
                 />

@@ -108,24 +108,24 @@ Föräldrar och andra vuxna som vill hjälpa till med lovverksamheten är varmt 
 Programmet publiceras här så snart det är klart.`,
   },
   {
-    slug: "ledare-sokes",
-    titel: "Vi söker fler ledare och vuxna som vill hjälpa till",
-    datum: "2026-11-28",
+    slug: "fotboll-och-inomhusfotboll",
+    titel: "Fotbollen rullar på i fem idrottshallar",
+    datum: "2026-12-20",
     ingress:
-      "Verksamheten växer, och då behövs fler vuxna omkring barnen – i läxhjälpen, på helgerna och under loven.",
-    bild: "ledare",
-    kategori: "Föreningsnytt",
-    text: `Allt arbete i SSFS är ideellt. Att verksamheten fungerar beror på att medlemmar, föräldrar och andra vuxna lägger sin tid på den. Nu behöver vi bli fler.
+      "Under helgerna spelar vi fotboll och inomhusfotboll. Verksamheten är spridd över fem hallar i Nordost, och alla är välkomna att prova.",
+    bild: "fotboll",
+    kategori: "Verksamhet",
+    text: `Fotbollen är den del av verksamheten som föreningen en gång började med, och den är fortfarande navet. Under helgerna arrangerar vi fotboll, inomhusfotboll och andra fysiska aktiviteter för barn och ungdomar.
 
-## Vad behövs?
+## Fem hallar i Nordost
 
-Vi söker personer som kan vara med i läxhjälpen, leda idrottsaktiviteter på helgerna eller följa med på utflykter under loven. Det behövs också hjälp med planering, kontakt med kommunen och administration.
+Verksamheten håller till i Lärjehallen, Rannebergshallen, Vettleskolans sporthall och Lilla Gårdstensskolans gymnastiksal. I Lövgärdet sker den i samarbete med SISU.
 
-## Du behöver inte vara expert
+## Mer än matchresultat
 
-Är du trygg med barn och ungdomar och kan avsätta några timmar i veckan kommer du långt. Kan du hjälpa till med matte eller svenska är det förstås extra välkommet, men det viktigaste är att du finns där.
+Genom idrotten arbetar vi med fysisk och psykisk hälsa, samarbete, ansvarstagande, disciplin och respekt för andra. Man behöver ingen tidigare erfarenhet och ingen egen utrustning för att börja.
 
-Hör av dig via kontaktformuläret så berättar vi mer.`,
+Vill du prova är du välkommen att höra av dig, så berättar vi var och när närmaste träning är.`,
   },
 ];
 
